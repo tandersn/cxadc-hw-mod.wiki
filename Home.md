@@ -4,10 +4,15 @@ Currently, the optimal setup is:
 * CARD:    White PCIe CX23883 card
 ![Stock White PCIe CX card](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/stockCXwhite.jpg)
 * AMP:     RMS mode configured AD8367 board
-* FILTER:  Mini Circuits SXLP 13+
+![AD8367 RMS board](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/ad8367_RMS/stockAD8367_RMS.jpg)
+* FILTER:  Mini Circuits SXLP-13+
 * CRYSTAL: 40MHz - ABRACON ABLS2-40.000MHZ-D4YF-T 18pF 30ppm HC-49/US 
 
-## AD8367 RMS MODE MOD
-1. 
+##  Modify the card to work with AD8367:
+The AD8367 (RMS or otherwise) works best with 200 Ohm load / termination per the datasheet. Note that this is NOT the optical value for use with OPA690 or OPA657. This mod is for AD8367 only.
+1. It's easier to do the mods if you remove the bracket temporarily, so do that first.
+2. Remove the 5 components annotated in RED, C59, C31, L8, R24, Y1:
+![Marked up white CX23883 card](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/cxcard4ad8367/stockCXwhite_markup.jpg)
+ 
 
 
