@@ -1,4 +1,5 @@
-##  Modify the card to work with AD8367 (RMS or otherwise):
+It goes without saying, but i'm going to say it anyway, you should double check each connection after each mod, with your multimeter. It can save you trouble later...
+
 The AD8367 (RMS or otherwise) works best with 200 Ohm load / termination per the datasheet. Note that this is NOT the optimal value for use with OPA690 or OPA657. **This mod is for use with AD8367 only.**
 1. It's easier to do the mods if you remove the bracket temporarily, so do that first.
 2. Remove the 5 components annotated in RED, C59, C31, L8, R24, Y1:
