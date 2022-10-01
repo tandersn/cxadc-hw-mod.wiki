@@ -24,7 +24,7 @@ The AD8367 (RMS or otherwise) works best with 200 Ohm load / termination per the
 5. Re - attach the bracket and install in computer.
 
 ## Modify the AD8367 RMS board
-The amp boards sold on ebay and aliexpress are most assuredly not configured for optimal use at base band, so some modifications are required. The AD8367 has internal 200 ohm termination, which works well with the laserdisc players i have tested. To prevent and DC issues, we install a capacitor on the input signal path. 
+The amp boards sold on ebay and aliexpress are most assuredly not configured for optimal use at baseband, so some modifications are required. The AD8367 has internal 200 ohm termination, which works well with the laserdisc players i have tested. To prevent and DC issues, we install a capacitor on the input signal path. 
 
 Unfortunately, the AD8367 RMS boards i have, have no indicators naming the components. So i  marked up the image directly. Remove the black jumpers that configure RMS mode for now (but make sure to put them back later!).
 
