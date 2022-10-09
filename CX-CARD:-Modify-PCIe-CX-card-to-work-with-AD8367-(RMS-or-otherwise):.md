@@ -8,8 +8,8 @@ This modification procedure uses 0603 SMD components, for alternates using "big"
 ### Picture of stock card with important components marked: ![marked up card](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/stockCXwhite_markup.jpg?raw=true)
 
 * It's easier to do the mods if you remove the bracket temporarily, so do that first.
-* Remove the crystal (in GREEN) and replace with the 40mhz crystal product listed on main page.
-* If using a BNC or SMA to RCA adapter: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/sma2rca.jpg?raw=true or https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/bnc2rca.png?raw=true , modify vmux 1 (RCA) input to remove components annotated in RED: C59, C31, L8, R24, Y1
+* Remove the crystal Y1 (in GREEN) and replace with the 40mhz crystal product listed on main page.
+* If using a BNC or SMA to RCA adapter: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/sma2rca.jpg?raw=true or https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/bnc2rca.png?raw=true , modify vmux 1 (RCA) input to remove components annotated in RED: C59, C31, L8, R24
 
 * > Solder a "0" ohm resistor in position L8
 * > Solder a "330" ohm resistor in position R24
