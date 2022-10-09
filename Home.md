@@ -8,7 +8,7 @@ Currently, working on this setup is:
 * POWER:   3x AAA battery holder with switch: https://www.amazon.com/LUORNG-Battery-Holder-Switch-Cover/dp/B09MLRNC6N
 * MISC:    resistors, capacitors, small project box, SMA/BNC/RCA adapters and connectors, small zip ties, double sided foam tape
 
-The RMS amp keeps the signal relatively steady, which means you can ld-decode with --noAGC, which speeds it up. 
+
 
 
 
