@@ -10,14 +10,15 @@ This modification procedure uses 0603 SMD components, for alternates using "big"
 * It's easier to do the mods if you remove the bracket temporarily, so do that first.
 * Remove the crystal (in GREEN) and replace with the 40mhz crystal product listed on main page.
 * If using a BNC or SMA to RCA adapter: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/sma2rca.jpg?raw=true or https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/bnc2rca.png?raw=true , modify vmux 1 (RCA) input to remove components annotated in RED: C59, C31, L8, R24, Y1
-*> Solder a "0" ohm resistor in position L8
-*> Solder a "330" ohm resistor in position R24
-*> Solder a "330" ohm resistor in position C59  
-*> Leave C31 unpopulated
+
+* > Solder a "0" ohm resistor in position L8
+* > Solder a "330" ohm resistor in position R24
+* > Solder a "330" ohm resistor in position C59  
+* > Leave C31 unpopulated
 * If using an SVIDEO to BNC breakout dongle: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/svid2bnc.jpeg?raw=true modify vmux 2 (svideo) input to remove components annotated in BLUE: C61, L3, R1
-*> Solder a "0" ohm resistor in position L3
-*> Solder a "330" ohm resistor in position R2
-*> Solder a "330" ohm resistor in position C61  
+* > Solder a "0" ohm resistor in position L3
+* > Solder a "330" ohm resistor in position R2
+* > Solder a "330" ohm resistor in position C61  
 * Personally, i prefer to remove the RCA jack and mount a BNC jack in its place (in conjunction with the vmux 1 mod from above)
 https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack
 * there is no detriment to modifying both inputs, other than you won't be able to use the card for regular CVBS capture.
