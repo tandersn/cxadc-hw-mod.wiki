@@ -1,6 +1,14 @@
 # Welcome to the cxadc-hw-mod wiki!
+## This is a "work in progress".  
 
-Currently, working on this setup is:
+The reason for HW modification is because we are using the devices for something other than the intentions they were designed for. 
+
+The CX card was designed to capture CVBS signals, so probably somewhere around 8mhz max frequency expectations, and the input filtering is designed around that. That's a fine frequency for VHS, but it is way too low for laserdisc, and possibly for some other tape formats (like SVHS).
+
+The pre assembled amplifier boards like the opa657 and ad8367 i have been using, it isn't 100% clear what they are assembled for and used for, i think maybe SDR application? If so, then they are designed to work optimally at much higher frequencies than baseband.
+
+
+Currently, working with this (my preferred) setup:
 * CARD:    White PCIe CX23883 card (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/stockCXwhite.jpg)
 * AMP:     RMS mode configured AD8367 board (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/ad8367_RMS/stockAD8367_RMS.jpg)
 * FILTER:  Mini Circuits SXLP-13+
