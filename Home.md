@@ -52,8 +52,11 @@ Both of the following captures were done with the same exact hardware, just with
 ![sharper filter](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/sharper_filter.PNG?raw=true)
 
 ### Directions for this mod:
-* https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise)
-* (optional) https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack
+* Mod card input components: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise)
+* Mod card for BNC (optional): https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack
+* Mod AD8367 RMS board: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367:-RMS-amp-board-modification
+* Assemble SXLP13+ LPF: https://github.com/tandersn/cxadc-hw-mod/wiki/Low-Pass-Filter-for-AD8367-set-up
+
 ***
 
 
