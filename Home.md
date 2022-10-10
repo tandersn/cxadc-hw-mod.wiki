@@ -35,7 +35,10 @@ With this setup, and the mods detailed in the pages to the right, i've achieved 
 * The AD8367 has a "self centering" function built in, it doesn't seem to work quite right with laserdisc RF, so this is why the output capacitor is required. In the essence of "less is more", i'd rather have less overall components in the chain.
 The last two bullets apply to ALL AD8367 boards.
 
-Both of these captures were done with the same exact hardware, just with the components in different orders (soft and sharp). 
+As mentioned earlier, the RMS board handles CAV discs nicely:
+![RMS readout](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/readouts/2x330RMS_lvl8_audacity.PNG?raw=true)
+
+Both of the following captures were done with the same exact hardware, just with the components in different orders (soft and sharp). 
 
 ### CX CARD AD8367 RMS setup with Softer Filter Setup (similar to the DdD) will get you an SNR readout like this:
 ![softer filter](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/softer_filter.PNG?raw=true)
@@ -44,9 +47,9 @@ Both of these captures were done with the same exact hardware, just with the com
 ![sharper filter](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/sharper_filter.PNG?raw=true)
 
 ### Directions for this mod:
-The card: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise):
-The amp: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-AMP:-board-modification
-The low pass filter: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-Low-Pass-Filter
+* The card: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise):
+* The amp: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-AMP:-board-modification
+* The low pass filter: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-Low-Pass-Filter
 
 ***
 
