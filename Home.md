@@ -12,7 +12,7 @@ The information below, is just what i've done, found, discovered, thus far. I ma
 
 At a certain point, things start to be subjective and relative to personal preference. I've seen this echoed in the community, some people prefer a sharp image with an acceptable amount of side effects (which results in a slightly lower ld-analyse SNR), and some people prefer a softer image with less artifacts (which results in a higher ld-analyse SNR). The placement of the components in the filter setup can change the result, i will document both ways, where i can. **NOTE** the soft/sharp filtering configuration is different per card + amp setup, and some cases, even OPPOSITE of each other. 
 
-### AD8367: Probably the most convenient setup.
+### AD8367: Probably the most convenient and economical setup.
 
 * CARD:    White PCIe CX23883 card (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/stockCXwhite.jpg)
 * AMP:     RMS mode configured AD8367 board (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/ad8367_RMS/stockAD8367_RMS.jpg)
