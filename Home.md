@@ -8,6 +8,8 @@ The pre assembled amplifier boards like the opa657 and ad8367 i have been using,
 
 The information below, is just what i've done, found, discovered, thus far. I make no claim that it is perfection, and actually, welcome and encourage others to take what has been found here, and perform your own experiments. Do your own modifications and tweaks, to move the progress forward. I probably have done _something_ wrong or sub-optimal. 😄 
 
+One issue here, is that some of the parts, the cost of shipping is high, but the is the same for up to a large number of parts. It would make economical sense, if someone were to buy in quantity, assemble, and sell fully made kits. 
+
 ### A note about filtering:
 
 At a certain point, things start to be subjective and relative to personal preference. I've seen this echoed in the community, some people prefer a sharp image with an acceptable amount of side effects (which results in a slightly lower ld-analyse SNR), and some people prefer a softer image with less artifacts (which results in a higher ld-analyse SNR). The placement of the components in the filter setup can change the result, i will document both ways, where i can. **NOTE** the soft/sharp filtering configuration is different per card + amp setup, and some cases, even OPPOSITE of each other. 
@@ -41,6 +43,10 @@ Both of these captures were done with the same exact hardware, just with the com
 ### CX CARD AD8367 RMS setup with Sharper Filter Setup will get you an SNR readout a little lower, like this:
 ![sharper filter](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/sharper_filter.PNG?raw=true)
 
+### Directions for this mod:
+The card: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise):
+The amp: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-AMP:-board-modification
+The low pass filter: (not yet added)
 
 ***
 
