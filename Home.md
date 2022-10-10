@@ -43,4 +43,4 @@ Here are a few comparison shots (same decode and ld-analyse settings):
 All my shots in the above links are from the capture i uploaded to IA: https://archive.org/details/4300-d-rf-tap-100-in-out-100it-opa-657-13lpf-grn-54c-2-8x-54-bi-50t-dxvx-2-fan-5  using opa657 amplifier, sxlp-13+ low pass filter, and the gain changing capture script. 
 
 
- 
+(for historical reference, this information is provided: https://github.com/tandersn/cxadc-hw-mod/blob/main/The_Historical_Documents/CX_(cxadc)_card_notes.pdf) 
