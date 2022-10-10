@@ -10,7 +10,7 @@ Here's a pre modification picture of the RMS board, for reference:https://github
 ![ad8367aru markup](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/ad8367_RMS/stockAD8367_RMS_markup.jpg)
 2. Optional, but recommended, remove the power supply block (green in this picture) and solder the wires from the battery pack directly to it. I have found it to be problematic and have intermittent connectivity issues. 
 3. After mods you should have something like this:
-![ad8367aru mod'd](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/ad8367_RMS/donecloseup.jpg)
+![ad8367aru mod'd](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/ad8367_RMS/donecloseup.png)
 4. Optional, but recommended, use foam type double sided tape to affix the amp board to the power pack, and zip tie the wires, apply tape to bottom of amp board:
 ![tape on board](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/ad8367_RMS/doulbe_tape_ad8367.jpg)
 Stick amp onto battery pack and zip tie wires:
