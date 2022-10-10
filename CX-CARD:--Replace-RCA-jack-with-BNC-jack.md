@@ -1,6 +1,6 @@
 WARNING:  Doing this mod makes it more difficult to change the card bracket from full height to half height, but since i know of no half height brackets for this card, that might be a moot point. I thought i would disclaim it anyways...
 
-I actually prefer to mod my cards with a BNC jack if they don't happen, the RCA and SVIDEO can wiggle / slip out over time and you end up with a poor connection.  Also, need one less adapter.
+I actually prefer to mod my cards with a BNC jack if they don't happen to have one already (blue cards), the RCA and SVIDEO can wiggle / slip out over time and you end up with a poor connection.  Also, need one less adapter.
 
 
 This mod is pretty simple:
