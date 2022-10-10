@@ -14,7 +14,7 @@ One issue here, is that some of the parts, the cost of shipping is high, but is 
 
 At a certain point, things start to be subjective and relative to personal preference. I've seen this echoed in the community, some people prefer a sharp image with an acceptable amount of side effects (which results in a slightly lower ld-analyse SNR), and some people prefer a softer image with less artifacts (which results in a higher ld-analyse SNR). The placement of the components in the filter setup can change the result, i will document both ways, where i can. **NOTE** the soft/sharp filtering configuration is different per card + amp setup, and some cases, even OPPOSITE of each other. 
 
-### AD8367: Probably the most convenient and economical setup.
+## AD8367 RMS Setup: Probably the most convenient and economical setup: "That'll do pig, that'll do..."  (or if you're younger: "That'll do donkey...")
 
 * CARD:    White PCIe CX23883 card (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/stockCXwhite.jpg)
 * AMP:     RMS mode configured AD8367 board (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/ad8367_RMS/stockAD8367_RMS%20.jpg)
@@ -53,6 +53,12 @@ Both of the following captures were done with the same exact hardware, just with
 * The low pass filter: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-Low-Pass-Filter
 
 ***
+### OPA657: The best i've been able to get: "The best of the best of the best, SIR!"
+(coming soon)
+
+
+***
+
 
 I'd note that the vectorscope readout fromm ggv1069 color bars comes closer to the right level with the sharper filter setup, and this is also the setup i personally prefer:
 ![my ia vectorscope](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/myia_vectorscope.PNG?raw=true)
