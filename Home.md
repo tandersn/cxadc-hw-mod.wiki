@@ -52,9 +52,7 @@ Both of the following captures were done with the same exact hardware, just with
 ![sharper filter](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/sharper_filter.PNG?raw=true)
 
 ### Directions for this mod:
-* The card: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise):
-* The amp: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-AMP:-board-modification
-* The Filter: https://github.com/tandersn/cxadc-hw-mod/wiki/Low-Pass-Filter-for-AD8367-set-up
+* https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise)
 
 ***
 
