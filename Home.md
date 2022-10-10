@@ -53,11 +53,7 @@ Both of the following captures were done with the same exact hardware, just with
 * The low pass filter: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-Low-Pass-Filter
 
 ***
-### OPA657: The best i've been able to get: "The best of the best of the best, SIR!"
-(coming soon)
 
-
-***
 
 
 I'd note that the vectorscope readout fromm ggv1069 color bars comes closer to the right level with the sharper filter setup, and this is also the setup i personally prefer:
