@@ -8,7 +8,7 @@ The pre assembled amplifier boards like the opa657 and ad8367 i have been using,
 
 The information below, is just what i've done, found, discovered, thus far. I make no claim that it is perfection, and actually, welcome and encourage others to take what has been found here, and perform your own experiments. Do your own modifications and tweaks, to move the progress forward. I probably have done _something_ wrong or sub-optimal. 😄 
 
-One issue here, is that some of the parts, the cost of shipping is high, but the is the same for up to a large number of parts. It would make economical sense, if someone were to buy in quantity, assemble, and sell fully made kits. 
+One issue here, is that some of the parts, the cost of shipping is high, but is the same for a large number of parts. It would make economical sense, if someone were to buy in quantity, assemble, and sell fully made kits. The crystals and low pass filters fall into this category. At around $1 for the crystal, and $14 for the filter, it's pretty inexpensive.  The shipping (USA to USA) is like $8 for the crystals and $12 for the filter!
 
 ### A note about filtering:
 
@@ -27,7 +27,7 @@ With this setup, and the mods detailed in the pages to the right, i've achieved 
 
 ### The pros of this setup, and the reasons i put it first are:
 * 5v single supply voltage (easy power configuration)
-* RMS mode means easy capture of CAV discs (no need to use cxlvlcavdd script)
+* RMS mode means easy capture of CAV discs (no need to use cxlvlcavdd script or 16 bit)
 * overall, less expensive than opa657 setup.
 ### The cons are:
 * The RMS version of the AD8367 board seems very fragile and is damaged easily
@@ -46,7 +46,7 @@ Both of these captures were done with the same exact hardware, just with the com
 ### Directions for this mod:
 The card: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise):
 The amp: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-AMP:-board-modification
-The low pass filter: (not yet added)
+The low pass filter: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-Low-Pass-Filter
 
 ***
 
