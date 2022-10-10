@@ -1,6 +1,6 @@
 It goes without saying, but i'm going to say it anyway, you should double check each connection after each mod, with your multimeter. It can save you trouble later...  (yes, i'm going to say this on almost every mod page!)
 
-The amp boards sold on ebay and aliexpress are most assuredly not configured for optimal use at baseband, so some modifications are required. The AD8367 has internal 200 ohm termination, which works well with the laserdisc players i have tested. To prevent and DC issues, we install a capacitor on the input and output signal path. 
+The amp boards sold on ebay and aliexpress are most assuredly not configured for optimal use at the frequencies we want, so some modifications are required. The AD8367 has internal 200 ohm termination, which works well with the laserdisc players i have tested. To prevent and DC issues, we install a capacitor on the input and output signal path. 
 
 Unfortunately, the AD8367 RMS boards i have, have no indicators naming the components. So i  marked up the image directly. Remove the black jumpers that configure RMS mode for now (but make sure to put them back later!). **ADDITIONALLY** the boards seem to be quite fragile, the traces come up off the PCB easily. Take extra caution to be gentle. 
 
