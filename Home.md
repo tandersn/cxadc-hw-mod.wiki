@@ -1,5 +1,5 @@
 # Welcome to the cxadc-hw-mod wiki!
-## This is a "work in progress".  
+
 
 The reason for HW modification is because we are using the devices for something other than the intentions they were designed for. 
 
