@@ -6,9 +6,14 @@ The CX card was designed to capture CVBS signals, so probably somewhere around 8
 
 The pre assembled amplifier boards like the opa657 and ad8367 i have been using, it isn't 100% clear what they are assembled for and used for, i think maybe SDR application? If so, then they are designed to work optimally at much higher frequencies than baseband.
 
-The information below, is just what i've done, found, discovered, thus far. I make no claim that it is perfection, and actually, welcome and encourage others to take what has been found here, and perform your own experiments. Do your own modifications and tweaks, to move the progress forward. 
+The information below, is just what i've done, found, discovered, thus far. I make no claim that it is perfection, and actually, welcome and encourage others to take what has been found here, and perform your own experiments. Do your own modifications and tweaks, to move the progress forward. I probably have done _something_ wrong or sub-optimal. 😄 
 
-Currently, working with this setup:
+### A note about filtering:
+
+At a certain point, things start to be subjective and relative to personal preference. I've seen this echoed in the community, some people prefer a sharp image with an acceptable amount of side effects (which results in a slightly lower ld-analyse SNR), and some people prefer a softer image with less artifacts (which results in a higher ld-analyse SNR). The placement of the components in the filter setup can change the result, i will document both ways, where i can. **NOTE** the soft/sharp filtering configuration is different per card + amp setup, and some cases, even OPPOSITE of each other. 
+
+### AD8367: Probably the most convenient setup.
+
 * CARD:    White PCIe CX23883 card (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/stockCXwhite.jpg)
 * AMP:     RMS mode configured AD8367 board (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/ad8367_RMS/stockAD8367_RMS.jpg)
 * FILTER:  Mini Circuits SXLP-13+
@@ -18,21 +23,28 @@ Currently, working with this setup:
 
 With this setup, and the mods detailed in the pages to the right, i've achieved very good results. 
 
-At a certain point, things start to be subjective and relative to personal preference. I've seen this echoed in the community, some people prefer a sharp image with an acceptable amount of side effects (which results in a slightly lower ld-analyse SNR), and some people prefer a softer image with less artifacts (which results in a higher ld-analyse SNR). The placement of the components in the filter setup can change the result, i will document 2 ways later (it's different per card + amp setup, so will have to do it individually). 
+### The pros of this setup, and the reasons i put it first are:
+* 5v single supply voltage (easy power configuration)
+* RMS mode means easy capture of CAV discs (no need to use cxlvlcavdd script)
+* overall, less expensive than opa657 setup.
+### The cons are:
+* The RMS version of the AD8367 board seems very fragile and is damaged easily
+(the following apply to all setups with AD8367 actually)
+* The 200 ohm load requirement of the AD8367 amps mean you have to buy non-standard resistors (~165-170), or use them in 2 in parallel 
+* The AD8367 has a "self centering" function built in, it doesn't seem to work quite right with laserdisc RF, so this is why the output capacitor is required. In the essence of "less is more", i'd rather have less overall components in the chain.
 
-Both of these captures were done with the same exact hardware, just with the components in different orders. 
+Both of these captures were done with the same exact hardware, just with the components in different orders (soft and sharp). 
 
-### CX CARD with Softer Filter Setup (similar to the DdD) will get you an SNR readout like this:
+### CX CARD AD8367 RMS setup with Softer Filter Setup (similar to the DdD) will get you an SNR readout like this:
 ![softer filter](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/softer_filter.PNG?raw=true)
 
-### CX CARD with Sharper Filter Setup will get you an SNR readout a little lower, like this:
+### CX CARD AD8367 RMS setup with Sharper Filter Setup will get you an SNR readout a little lower, like this:
 ![sharper filter](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/sharper_filter.PNG?raw=true)
 
 
 ***
 
-
-I'd note that the vectorscope readout form ggv1069 comes closer with the sharper filter setup, and this is also the setup i personally prefer:
+I'd note that the vectorscope readout fromm ggv1069 color bars comes closer to the right level with the sharper filter setup, and this is also the setup i personally prefer:
 ![my ia vectorscope](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/myia_vectorscope.PNG?raw=true)
 
 Here are a few comparison shots (same decode and ld-analyse settings):
@@ -43,4 +55,4 @@ Here are a few comparison shots (same decode and ld-analyse settings):
 All my shots in the above links are from the capture i uploaded to IA: https://archive.org/details/4300-d-rf-tap-100-in-out-100it-opa-657-13lpf-grn-54c-2-8x-54-bi-50t-dxvx-2-fan-5  using opa657 amplifier, sxlp-13+ low pass filter, and the gain changing capture script. 
 
 
-(for historical reference, this information is provided: https://github.com/tandersn/cxadc-hw-mod/blob/main/The_Historical_Documents/CX_(cxadc)_card_notes.pdf) 
+(for historical reference, this older document is provided: https://github.com/tandersn/cxadc-hw-mod/blob/main/The_Historical_Documents/CX_(cxadc)_card_notes.pdf) 
