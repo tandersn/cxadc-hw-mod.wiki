@@ -1,14 +1,14 @@
 # Welcome to the cxadc-hw-mod wiki!
 
-
 The reason for HW modification is because we are using the devices for something other than the intentions they were designed for. 
 
 The CX card was designed to capture CVBS signals, so probably somewhere around 8mhz max frequency expectations, and the input filtering is designed around that. That's a fine frequency for VHS, but it is way too low for laserdisc, and possibly for some other tape formats (like SVHS).
 
 The pre assembled amplifier boards like the opa657 and ad8367 i have been using, it isn't 100% clear what they are assembled for and used for, i think maybe SDR application? If so, then they are designed to work optimally at much higher frequencies than baseband.
 
+The information below, is just what i've done, found, discovered, thus far. I make no claim that it is perfection, and actually, welcome and encourage others to take what has been found here, and perform your own experiments. Do your own modifications and tweaks, to move the progress forward. 
 
-Currently, working with this (my preferred) setup:
+Currently, working with this setup:
 * CARD:    White PCIe CX23883 card (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/stockCXwhite.jpg)
 * AMP:     RMS mode configured AD8367 board (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/ad8367_RMS/stockAD8367_RMS.jpg)
 * FILTER:  Mini Circuits SXLP-13+
@@ -27,6 +27,10 @@ Both of these captures were done with the same exact hardware, just with the com
 
 ### CX CARD with Sharper Filter Setup will get you an SNR readout a little lower, like this:
 ![sharper filter](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/sharper_filter.PNG?raw=true)
+
+
+***
+
 
 I'd note that the vectorscope readout form ggv1069 comes closer with the sharper filter setup, and this is also the setup i personally prefer:
 ![my ia vectorscope](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/myia_vectorscope.PNG?raw=true)
