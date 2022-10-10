@@ -16,10 +16,27 @@ Currently, working with this (my preferred) setup:
 * POWER:   3x AAA battery holder with switch: https://www.amazon.com/LUORNG-Battery-Holder-Switch-Cover/dp/B09MLRNC6N
 * MISC:    resistors, capacitors, small project box, SMA/BNC/RCA adapters and connectors, small zip ties, double sided foam tape
 
+With this setup, and the mods detailed in the pages to the right, i've achieved very good results. 
 
+At a certain point, things start to be subjective and relative to personal preference. I've seen this echoed in the community, some people prefer a sharp image with an acceptable amount of side effects (which results in a slightly lower ld-analyse SNR), and some people prefer a softer image with less artifacts (which results in a higher ld-analyse SNR). The placement of the components in the filter setup can change the result, i will document 2 ways later (it's different per card + amp setup, so will have to do it individually). 
 
+Both of these captures were done with the same exact hardware, just with the components in different orders. 
 
+### CX CARD with Softer Filter Setup (similar to the DdD) will get you an SNR readout like this:
+![softer filter](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/softer_filter.PNG?raw=true)
 
+### CX CARD with Sharper Filter Setup will get you an SNR readout a little lower, like this:
+![sharper filter](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/sharper_filter.PNG?raw=true)
+
+I'd note that the vectorscope readout form ggv1069 comes closer with the sharper filter setup, and this is also the setup i personally prefer:
+![my ia vectorscope](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/myia_vectorscope.PNG?raw=true)
+
+Here are a few comparison shots (same decode and ld-analyse settings):
+https://imgsli.com/MTA1MDMw
+https://imgsli.com/MTA1MDMy
+https://imgsli.com/MTA1MDMz
+
+All my shots in the above links are from the capture i uploaded to IA: https://archive.org/details/4300-d-rf-tap-100-in-out-100it-opa-657-13lpf-grn-54c-2-8x-54-bi-50t-dxvx-2-fan-5  using opa657 amplifier, sxlp-13+ low pass filter, and the gain changing capture script. 
 
 
  
