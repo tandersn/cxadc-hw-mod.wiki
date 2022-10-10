@@ -54,7 +54,7 @@ Both of the following captures were done with the same exact hardware, just with
 ### Directions for this mod:
 * The card: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise):
 * The amp: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-AMP:-board-modification
-* The low pass filter: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-Low-Pass-Filter
+* The Filter: https://github.com/tandersn/cxadc-hw-mod/wiki/Low-Pass-Filter-for-AD8367-set-up
 
 ***
 
