@@ -29,9 +29,9 @@ With this setup, and the mods detailed in the pages to the right, i've achieved 
 * overall, less expensive than opa657 setup.
 ### The cons are:
 * The RMS version of the AD8367 board seems very fragile and is damaged easily
-(the following apply to all setups with AD8367 actually)
 * The 200 ohm load requirement of the AD8367 amps mean you have to buy non-standard resistors (~165-170), or use them in 2 in parallel 
 * The AD8367 has a "self centering" function built in, it doesn't seem to work quite right with laserdisc RF, so this is why the output capacitor is required. In the essence of "less is more", i'd rather have less overall components in the chain.
+The last two bullets apply to ALL AD8367 boards.
 
 Both of these captures were done with the same exact hardware, just with the components in different orders (soft and sharp). 
 
