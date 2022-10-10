@@ -53,7 +53,7 @@ Both of the following captures were done with the same exact hardware, just with
 
 ### Directions for this mod:
 * https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise)
-
+* (optional) https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack
 ***
 
 
