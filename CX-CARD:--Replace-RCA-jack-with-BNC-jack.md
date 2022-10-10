@@ -11,3 +11,5 @@ This mod is pretty simple:
 * If you do it just right, the PCB will hold the nut, and use a bnc cable connected to the jack to tighten it. 
 * once the bnc jack is tight, solder a wire from the center of the jack to the PCB where the old RCA center pin was connected
 ![bnc jack mod](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/cxcardtobnc/bncmod%2Bsit2.jpg)
+
+DONE
