@@ -36,9 +36,9 @@ I'd note that the vectorscope readout form ggv1069 comes closer with the sharper
 ![my ia vectorscope](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/myia_vectorscope.PNG?raw=true)
 
 Here are a few comparison shots (same decode and ld-analyse settings):
-https://imgsli.com/MTA1MDMw
-https://imgsli.com/MTA1MDMy
-https://imgsli.com/MTA1MDMz
+* https://imgsli.com/MTA1MDMw
+* https://imgsli.com/MTA1MDMy
+* https://imgsli.com/MTA1MDMz
 
 All my shots in the above links are from the capture i uploaded to IA: https://archive.org/details/4300-d-rf-tap-100-in-out-100it-opa-657-13lpf-grn-54c-2-8x-54-bi-50t-dxvx-2-fan-5  using opa657 amplifier, sxlp-13+ low pass filter, and the gain changing capture script. 
 
