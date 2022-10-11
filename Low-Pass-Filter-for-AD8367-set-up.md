@@ -2,7 +2,7 @@ The SXLP-13+ Low Pass filter from mini-circuits works exceedingly well for Laser
 
 ***
 
-### NOTE: the triangle itself is ground / shield it is the pad adjacent to the triangle that is PIN #1. Do not solder your signal wire to the triangle (ask me how i found this out!).
+### NOTE: the triangle itself is ground / shield. It is the pad adjacent to the triangle that is PIN #1. Do not solder your signal wire to the triangle (ask me how i found this out!).
 
 ***
 
