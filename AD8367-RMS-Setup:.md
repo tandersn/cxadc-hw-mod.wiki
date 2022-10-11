@@ -6,7 +6,7 @@
 * POWER:   3x AAA battery holder with switch: https://www.amazon.com/LUORNG-Battery-Holder-Switch-Cover/dp/B09MLRNC6N
 * MISC:    resistors, capacitors, small project box, SMA/BNC/RCA adapters and connectors, small zip ties, double sided foam tape
 
-With this setup, and the mods detailed in the pages to the right, i've achieved very good results. 
+## With this setup, and the mods detailed in the pages to the right, i've achieved very good results. PLEASE READ through all the pages before starting, as some mods negate the steps of other mods. For example: Doing the direct wire mod negates the need to remove / replace SMD components.
 
 ### The pros of this setup, and the reasons i put it first are:
 * 5v single supply voltage (easy power configuration)
