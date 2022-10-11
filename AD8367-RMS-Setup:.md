@@ -38,8 +38,11 @@ Both of the following captures were done with the same exact hardware, just with
 
 ## Arranging the components:
 ### CX CARD AD8367 RMS setup with Softer Filter Setup:
+AMP --> Resistor --> Filter --> CX Card
 ![res fil](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_ad8367_res_fil.jpg?raw=true)
 
 ### CX CARD AD8367 RMS setup with Sharper Filter Setup:
+AMP --> Filter --> Resistor --> CX Card
 ![fil res](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_ad8367_fil_res.jpg?raw=true)
 
+## NOTE: The "filter / resistor" placement combination with regard to sharp / soft is opposite for AD8367 setup when compared to OPA657 setup. 
