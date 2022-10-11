@@ -10,7 +10,7 @@ This mod is not for the faint of heart, however, to be honest, this is my prefer
 
 ***
 
-## This mode requires the BNC mod: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack  but don't do the last step of that mod.
+## This mod requires the BNC mod: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack  but don't do the last step of that mod.
 ### The DC blocking caps for the PCIe cx card are:
 * VMUX 0 = C16 (unpopulated on white card)
 * VMUX 1 = C53
