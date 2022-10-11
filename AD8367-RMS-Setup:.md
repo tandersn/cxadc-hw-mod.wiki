@@ -35,3 +35,11 @@ Both of the following captures were done with the same exact hardware, just with
 * Mod card for BNC (optional): https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack
 * Mod AD8367 RMS board: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367:-RMS-amp-board-modification
 * Assemble SXLP13+ LPF: https://github.com/tandersn/cxadc-hw-mod/wiki/Low-Pass-Filter-for-AD8367-set-up
+
+## Arranging the components:
+### CX CARD AD8367 RMS setup with Softer Filter Setup:
+![res fil](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_ad8367_res_fil.jpg?raw=true)
+
+### CX CARD AD8367 RMS setup with Sharper Filter Setup:
+![fil res](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_ad8367_fil_res.jpg?raw=true)
+
