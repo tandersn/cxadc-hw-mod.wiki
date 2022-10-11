@@ -17,6 +17,8 @@ At a certain point, things start to be subjective and relative to personal prefe
 ## The PCIe CX Card
 The reason this is all based around the PCIe CX cards, is because they are all relatively the same schematically, and they are readily available to purchase new from various places. The PCI cards, have too much variation to adequately instruct everyone on how to modify it. 
 
+***
+
 ## AD8367 RMS Setup: Probably the most convenient and economical setup: "That'll do pig, that'll do..."  (or if you're younger: "That'll do donkey, that'll do...")
 * [AD8367-RMS-Setup](https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-Setup:)
 ***
