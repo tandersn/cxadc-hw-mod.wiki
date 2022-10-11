@@ -19,7 +19,7 @@ The reason this is all based around the PCIe CX cards, is because they are all r
 
 
 ## AD8367 RMS Setup: Probably the most convenient and economical setup: "That'll do pig, that'll do..."  (or if you're younger: "That'll do donkey...")
-* https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-Setup:
+* 'https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-Setup:'
 ***
 
 
