@@ -18,7 +18,18 @@ At a certain point, things start to be subjective and relative to personal prefe
 The reason this is all based around the PCIe CX cards, is because they are all relatively the same schematically, and they are readily available to purchase new from various places. The PCI cards, have too much variation to adequately instruct everyone on how to modify it. 
 
 ***
+## About the different amp setups:
 
+Using anything other than the RMS amp, you'll also have to use the CAV capture script included with the cxadc driver. This is to account for the signal strength change over the course of the disc. The procedure has a few steps.  The RMS board reduces the complexity of CAV capture.
+
+When it comes to the AD8367 vs OPA675 setups, when modding the CX card you remove the same onboard components . If using external termination, then technically modding the card is the same, however you'd have to make a custom terminator to use with AD8367 (of about ~170ohms). The opa657 works with 50ohm load. The ad8367 needs just above 200 ohm load. In addition to the ~170 ohm termination you use with the AD8367, you also need a ~50ohm resistor in series with the signal path, either before or after the low pass filter. If doing onboard card mod, removing old components, and replacing with new ones to meet the termination requirements, then it's one 50ohm and one 0ohm for the opa657 setup, and two 330ohm and one 0ohm for the AD8367 setup (you can actually use a single ~170ohm resistor, but that's a non standard value, hard to find). 
+
+Note that using the opa657 board requires a more complex power source,  +5v and -5v, whereas the AD8367 works on a single power source with a wide tolerance. 
+
+Using opa657 and non RMS AD8367 would also require the use of the special CAV capture script. The RMS board build does not. 
+
+
+***
 ## AD8367 RMS Setup: Probably the most convenient and economical setup: "That'll do pig, that'll do..."  (or if you're younger: "That'll do donkey, that'll do...")
 * [AD8367-RMS-Setup](https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-Setup:)
 ***
