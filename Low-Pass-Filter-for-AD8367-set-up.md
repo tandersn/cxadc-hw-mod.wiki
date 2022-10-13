@@ -6,7 +6,17 @@ The SXLP-13+ Low Pass filter from mini-circuits works exceedingly well for Laser
 
 ***
 
-Pin #1 and Pin #8 are the signal path pins, the rest are all ground (review the datasheet for clarification).  I'm not going to do step by step instructions here, as it is pretty straightforward. Connect PIN #1 and PIN #8 to the center of your connectors / cables with a 47-51 ohm resistor in series. Annotate which end has the resistor, it makes a difference in the filter performance. In this first setup, i use a simple project box and BNC panel mount connectors:
+Pin #1 and Pin #8 are the signal path pins, the rest are all ground (review the datasheet for clarification).  I'm not going to do step by step instructions here, as it is pretty straightforward. Connect PIN #1 and PIN #8 to the center of your connectors / cables with a 47-51 ohm resistor in series. Annotate which end has the resistor, it makes a difference in the filter performance.
+
+***
+
+### Experimental:
+On the previous pages i mentioned a "soft" and "sharp" setup. There is technically, even a "super sharp" setup: By not including a resistor in the filter at all (as shown below in the cable filter setup), and using a 220 ohm resistor for termination. This increases the gain the CX ADC sees though, and on some of my discs, it had me all the way at 0 with no room to go down. Because there are possibly discs that register higher than the ones i have, it is possible you could end up with a situation where you couldn't get the gain low enough. 
+
+***
+Continuing with our regular programming...
+
+In this first setup, i use a simple project box and BNC panel mount connectors:
 ![open lpf](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/open_ad8367_13+.jpg?raw=true)
 ![close lpf](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/close_ad8367_13+.jpg?raw=true)
 
