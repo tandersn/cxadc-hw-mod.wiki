@@ -5,6 +5,13 @@ This modification procedure uses 0603 SMD components, for alternates using "big"
 ### The AD8367 (RMS or otherwise) works best with 175~225 ohm load / termination per the datasheet. Note that this is NOT the optimal value for use with OPA690 or OPA657. **This mod is for use with AD8367 only.
 
 ### Picture of stock card for reference: https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/cxcard4ad8367/stockCXwhite.jpg
+
+***
+### Experimental:
+On the previous pages i mentioned a "soft" and "sharp" setup. There is technically, even a "super sharp" setup: By not including a resistor in the filter at all (as shown below in the cable filter setup, see filter mod page), and using a 220 ohm resistor for termination. This increases the gain the CX ADC sees though, and on some of my discs, it had me all the way at 0 with no room to go down. Because there are possibly discs that register higher than the ones i have, it is possible you could end up with a situation where you couldn't get the gain low enough in "super sharp" mode. Below are instructions to mode the card with 2x 330ohm resistors. If you instead use a single 220ohm, and no resistor in your filter, you will have the super sharp setup. However, you could run into a situation where the signal is too strong.  You've been warned.  
+***
+
+
 ### Picture of stock card with important components marked: ![marked up card](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/stockCXwhite_markup.jpg?raw=true)
 
 * It's easier to do the mods if you remove the bracket temporarily, so do that first.
