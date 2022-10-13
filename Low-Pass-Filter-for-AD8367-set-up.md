@@ -13,5 +13,5 @@ Pin #1 and Pin #8 are the signal path pins, the rest are all ground (review the 
 ***
 
 An alternate way, is to cut a BNC/SMA cable in half, and solder the cut ends to the filter inside a project box or something else. Make sure you use the zip ties **tight** to keep the cable pulling on the filter, and pulling off the pads of the filter. NOTE: in this picture the resistor is absent, but for AD8367 operation, you need it, just like the box lpf above. This picture is just an example:
-![cut wire no resistor](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/cut_cable_slxp-13+.png?raw=true)
+![cut wire no resistor](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/LowPassFilter/cut_cable_slxp-13%2B.png)
 
