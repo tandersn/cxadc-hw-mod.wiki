@@ -14,6 +14,14 @@ One issue here, is that some of the parts, the cost of shipping is high, but is 
 
 At a certain point, things start to be subjective and relative to personal preference. I've seen this echoed in the community, some people prefer a sharp image, which tends to show the noise a little more (which results in a slightly lower ld-analyse SNR), and some people prefer a softer image with less noise (which results in a higher ld-analyse SNR). The placement of the components in the filter setup can change the result, i will document both ways, where i can. **NOTE** the soft/sharp filtering configuration is different per card + amp setup, and some cases, even OPPOSITE of each other. 
 
+Note that it is possible to mod CX card with a 54mhz crystal (heatsink required, small fan blowing on it suggested), and at that rate, it seems to be able to work with laserdisc RF with **no low pass filter** (this is good because the low pass filter is the most cumbersome item to obtain):
+* with SXLP-13+ `/getsnr FULL_4300D_rfTap_100InOut100itOPA657_13+lpf_GRN54c2_bi50t_dxvx2_FAN_50k150ciCXlvladj_gain+1_ggv1069.r8.tbc.json
+Total Fields: 50437  Averaged White SNR: 39.894  Averaged Black SNR: 40.622`
+* with no LPF `ggv1069DbS1_4300d_RFtap_mod100iotPA657_NOlpf_smOrngBNC_modBNCg54c2@8x54_Bit50_DXVX2_bgfanhs_cxlvlcav_pgwaydown.r8.tbc.json
+50407 ,39.703 ,40.465`
+
+With no filter, essentially only the "sharper" configuration is available though. 
+
 ## The PCIe CX Card
 The reason this is all based around the PCIe CX cards, is because they are all relatively the same schematically, and they are readily available to purchase new from various places. The PCI cards, have too much variation to adequately instruct everyone on how to modify it. 
 
