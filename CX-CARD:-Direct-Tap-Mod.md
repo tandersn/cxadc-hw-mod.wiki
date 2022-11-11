@@ -26,6 +26,8 @@ This mod is not for the faint of heart, however, to be honest, this is my prefer
 * Solder a wire from the BNC connector to the "away from the chip side" of the DC blocking cap as shown in the pictures. 
 * If using an external T connector and Terminator, you're done!
 * If not using external terminator, add a normal size resistor for termination, using values appropriate for your particular setup:
+
+
 ![Big Internal Termination](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcardtobnc/BgIntTerm.jpg?raw=true)
 
 
