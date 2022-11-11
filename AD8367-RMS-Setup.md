@@ -11,7 +11,7 @@
 ### The pros of this setup, and the reasons i put it first are:
 * 5v single supply voltage (easy power configuration)
 * RMS mode means easy capture of CAV discs (no need to use cxlvlcavdd script or 16 bit)
-* overall, less expensive than opa657 setup.
+* overall, less expensive and less complex than opa657 setup.
 ### The cons are:
 * The RMS version of the AD8367 board seems very fragile and is damaged easily
 * The 200 ohm load requirement of the AD8367 amps mean you have to buy non-standard resistors (~165-170), or use them in 2 in parallel 
