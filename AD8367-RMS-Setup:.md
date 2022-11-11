@@ -18,7 +18,9 @@
 * The AD8367 has a "self centering" function built in, it doesn't seem to work quite right with laserdisc RF, so this is why the output capacitor is required. In the essence of "less is more", i'd rather have less overall components in the chain.
 
 
-The last two bullets apply to ALL AD8367 boards. As mentioned earlier, the RMS board handles CAV discs nicely:
+The last two bullets apply to ALL AD8367 boards. 
+
+As mentioned earlier, the RMS board handles CAV discs nicely:
 ![RMS readout](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/readouts/2x330RMS_lvl8_audacity.PNG?raw=true)
 (that's an entire capture of ggv1069 test disc)
 
