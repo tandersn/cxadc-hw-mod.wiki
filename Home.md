@@ -22,6 +22,11 @@ Total Fields: 50437  Averaged White SNR: 39.894  Averaged Black SNR: 40.622`
 
 With no filter, essentially only the "sharper" configuration is available though. 
 
+## Replacing the XTAL (timing crystal)
+
+You can increase the raw sampling rate of the cx raw capture, by upgrading the hardware timing crystal.  40mhz is the easiest (same form factor) and matches the *-decode tool chain. Other speeds might be useful for other applications (54msps seems to be enough to capture MUSE LD for instance).  Here is a list of crystals tried and known to work: 
+[XTAL List](https://github.com/tandersn/cxadc-hw-mod/wiki/Crystals-(XTAL))
+
 ## The PCIe CX Card
 The reason this is all based around the PCIe CX cards, is because they are all relatively the same schematically, and they are readily available to purchase new from various places. The PCI cards, have too much variation to adequately instruct everyone on how to modify it. 
 
