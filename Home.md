@@ -22,7 +22,7 @@ Total Fields: 50437  Averaged White SNR: 39.894  Averaged Black SNR: 40.622`
 
 With no filter, essentially only the "sharper" configuration is available though. 
 
-## Replacing the XTAL (timing crystal)
+### Replacing the XTAL (timing crystal)
 
 You can increase the raw sampling rate of the cx raw capture, by upgrading the hardware timing crystal.  40mhz is the easiest (same form factor) and matches the *-decode tool chain. This will be part of the mod procedures documented later on. For informational purposes, other speeds might be useful for other applications (54msps seems to be enough to capture MUSE LD for instance).  Here is a list of crystals tried and known to work: 
 [XTAL List](https://github.com/tandersn/cxadc-hw-mod/wiki/Crystals-(XTAL))
@@ -33,7 +33,7 @@ Note that capturing at speeds slower or faster than 40msps, engages the resample
 The reason this is all based around the PCIe CX cards, is because they are all relatively the same schematically, and they are readily available to purchase new from various places. The PCI cards, have too much variation to adequately instruct everyone on how to modify it. 
 
 ***
-## About the different amp setups:
+### About the different amp setups:
 
 Using anything other than the RMS amp, you'll also have to use the CAV capture script included with the cxadc driver. This is to account for the signal strength change over the course of the disc. The procedure has a few steps.  The RMS board reduces the complexity of CAV capture.
 
@@ -45,7 +45,7 @@ Using opa657 and non RMS AD8367 would also require the use of the special CAV ca
 
 
 ***
-## AD8367 RMS Setup: Probably the most convenient setup: "That'll do pig, that'll do..."  (or if you're younger: "That'll do donkey, that'll do...")
+### AD8367 RMS Setup: Probably the most convenient setup: "That'll do pig, that'll do..."  (or if you're younger: "That'll do donkey, that'll do...")
 * [AD8367-RMS-Setup](https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-Setup)
 ***
 
