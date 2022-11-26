@@ -13,7 +13,7 @@ One issue here, is that some of the parts, the cost of shipping is high, but is 
 ### The PCIe CX Card
 The reason this is all based around the PCIe CX cards, is because they are all relatively the same schematically, and they are readily available to purchase new from various places. The PCI cards, have too much variation to adequately instruct everyone on how to modify it. 
 
-### A note about filtering:
+### A note about filtering
 
 At a certain point, things start to be subjective and relative to personal preference. I've seen this echoed in the community, some people prefer a sharp image, which tends to show the noise a little more (which results in a slightly lower ld-analyse SNR), and some people prefer a softer image with less noise (which results in a higher ld-analyse SNR). The placement of the components in the filter setup can change the result, i will document both ways, where i can. **NOTE** the soft/sharp filtering configuration is different per card + amp setup, and some cases, even OPPOSITE of each other. 
 
@@ -34,7 +34,7 @@ Note that capturing at speeds slower or faster than 40msps, engages the resample
 
 
 ***
-### About the different amp setups:
+### About the different amp setups
 
 Using anything other than the RMS amp, you'll also have to use the CAV capture script included with the cxadc driver. This is to account for the signal strength change over the course of the disc. The procedure has a few steps.  The RMS board reduces the complexity of CAV capture.
 
@@ -46,7 +46,10 @@ Using opa657 and non RMS AD8367 would also require the use of the special CAV ca
 
 
 ***
-### AD8367 RMS Setup: Probably the most convenient setup: "That'll do pig, that'll do..."  (or if you're younger: "That'll do donkey, that'll do...")
+### AD8367 RMS Setup: Probably the most convenient setup
+
+ "That'll do pig, that'll do..."  (or if you're younger: "That'll do donkey, that'll do...")
+
 * [AD8367-RMS-Setup](https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-Setup)
 ***
 
