@@ -56,7 +56,8 @@ Using opa657 and non RMS AD8367 would also require the use of the special CAV ca
 ***
 
 
-## Note
+## Reaeouts
+
 I'd note that the vectorscope readout fromm ggv1069 color bars comes closer to the right level with the sharper filter setup, and this is also the setup i personally prefer:
 ![my ia vectorscope](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/myia_vectorscope.PNG?raw=true)
 
