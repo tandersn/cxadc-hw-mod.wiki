@@ -25,7 +25,7 @@ Total Fields: 50437  Averaged White SNR: 39.894  Averaged Black SNR: 40.622`
 
 With no filter, essentially only the "sharper" configuration is available though. 
 ***
-## Replacing the XTAL (timing crystal)
+## Replacing the timing crystal
 
 You can increase the raw sampling rate of the cx raw capture, by upgrading the hardware timing crystal.  40mhz is the easiest (same form factor) and matches the *-decode tool chain. This will be part of the mod procedures documented later on. For informational purposes, other speeds might be useful for other applications (54msps seems to be enough to capture MUSE LD for instance).  Here is a list of crystals tried and known to work: 
 [XTAL List](https://github.com/tandersn/cxadc-hw-mod/wiki/Crystals-(XTAL))
@@ -56,7 +56,7 @@ Using opa657 and non RMS AD8367 would also require the use of the special CAV ca
 ***
 
 
-## Reaeouts
+## Readouts
 
 I'd note that the vectorscope readout fromm ggv1069 color bars comes closer to the right level with the sharper filter setup, and this is also the setup i personally prefer:
 ![my ia vectorscope](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/myia_vectorscope.PNG?raw=true)
