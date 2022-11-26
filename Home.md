@@ -1,4 +1,4 @@
-# Welcome to the cxadc-hw-mod wiki!
+## Overview
 
 The reason for HW modification is because we are using the devices for something other than the intentions they were designed for. 
 
@@ -9,6 +9,9 @@ The pre assembled amplifier boards like the opa657 and ad8367 i have been using,
 The information below, is just what i've done, found, discovered, thus far. I make no claim that it is perfection, and actually, welcome and encourage others to take what has been found here, and perform your own experiments. Do your own modifications and tweaks, to move the progress forward. I probably have done _something_ wrong or sub-optimal. 😄 
 
 One issue here, is that some of the parts, the cost of shipping is high, but is the same for a large number of parts. It would make economical sense, if someone were to buy in quantity, assemble, and sell fully made kits. The crystals and low pass filters fall into this category. At around $1 for the crystal, and $14 for the filter, it's pretty inexpensive.  The shipping (USA to USA) is like $8 for the crystals and $12 for the filter!
+
+### The PCIe CX Card
+The reason this is all based around the PCIe CX cards, is because they are all relatively the same schematically, and they are readily available to purchase new from various places. The PCI cards, have too much variation to adequately instruct everyone on how to modify it. 
 
 ### A note about filtering:
 
@@ -29,8 +32,6 @@ You can increase the raw sampling rate of the cx raw capture, by upgrading the h
 
 Note that capturing at speeds slower or faster than 40msps, engages the resampler function of the *-decode tools, and will take slightly longer, and also the seek functionality precision ( -S ) is reduced. 
 
-## The PCIe CX Card
-The reason this is all based around the PCIe CX cards, is because they are all relatively the same schematically, and they are readily available to purchase new from various places. The PCI cards, have too much variation to adequately instruct everyone on how to modify it. 
 
 ***
 ### About the different amp setups:
