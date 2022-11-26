@@ -2,7 +2,7 @@
 
 ## Introduction
 - [Overview](Home#Overview)
-- [Home](A note about filtering)
+- [The PCIe CX Card](Home#The PCIe CX Card)
 - [Home](Rreplacing the timing crystal)
 - [Home](About the different amp setups)
 - [Home](Readouts)
