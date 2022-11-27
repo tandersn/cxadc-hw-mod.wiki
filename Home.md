@@ -48,9 +48,8 @@ Using opa657 and non RMS AD8367 would also require the use of the special CAV ca
 ***
 ## Assemblies 
 
-### AD8367 RMS Setup: Probably the most convenient setup
-
- "That'll do pig, that'll do..."  (or if you're younger: "That'll do donkey, that'll do...")
+### AD8367 RMS Setup: 
+Probably the most convenient setup, "That'll do pig, that'll do..."  (or if you're younger: "That'll do donkey, that'll do...")
 * [AD8367-RMS-Setup](https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-Setup)
 
 ***
