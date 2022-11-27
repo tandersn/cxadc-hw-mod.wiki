@@ -1,5 +1,7 @@
 The SXLP-13+ Low Pass filter from mini-circuits works exceedingly well for Laserdisc and VHS RF capture (it is not sufficient for MUSE LD capture). It's a nice little box with a shield housing already on it. PIN 1 is annotated by a small triangle in one corner of the bottom PCB. 
 
+If you wish to skip this, the BLP-10.7+ also works very well. It costs more, and has a lower cut-off, but does work well (it is still < 3db attenuation @ 14mhz, which is very close to the DdD filter spec). 
+
 ***
 
 ### NOTE: the triangle itself is ground / shield. It is the pad adjacent to the triangle that is PIN #1. Do not solder your signal wire to the triangle (ask me how i found this out!).
