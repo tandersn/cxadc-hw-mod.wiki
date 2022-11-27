@@ -11,7 +11,7 @@
 ## AD8367 RMS Setu
 - [Overview](https://github.com/tandersn/cxadc-hw-mod/wiki#assemblies)
 - [AD8367 CX card mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise))
--- [Optional: BNC mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack)
--- [Optional: BNC direct mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Direct-Tap-Mod)
+- [Optional: BNC mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack)
+- [Optional: BNC direct mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Direct-Tap-Mod)
 - [Mod AD8367 RMS board](https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367:-RMS-amp-board-modification)
 - [Assemble Filter](https://github.com/tandersn/cxadc-hw-mod/wiki/Low-Pass-Filter-for-AD8367-set-up)
