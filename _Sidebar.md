@@ -4,7 +4,7 @@
 - [Overview](Home#Overview)
 - [Why the PCIe CX Card](https://github.com/tandersn/cxadc-hw-mod/wiki#the-pcie-cx-card)
 - [Filtering](https://github.com/tandersn/cxadc-hw-mod/wiki#a-note-about-filtering)
-- [Replace Timing Crystal](https://github.com/tandersn/cxadc-hw-mod/wiki#a-note-about-filtering)
+- [Replace Timing Crystal](https://github.com/tandersn/cxadc-hw-mod/wiki#replacing-the-timing-crystal)
 - [Different Amplifiers](https://github.com/tandersn/cxadc-hw-mod/wiki#about-the-different-amp-setups)
 - [Readouts](https://github.com/tandersn/cxadc-hw-mod/wiki#readouts)
 - [The Various Assemblies](https://github.com/tandersn/cxadc-hw-mod/wiki#assemblies)
