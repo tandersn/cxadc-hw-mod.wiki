@@ -15,6 +15,8 @@ The reason this is all based around the PCIe CX cards, is because they are all r
 ***
 ## A note about filtering
 
+In the documentation herein, the default filter is the SXLP-13+ from mini-circuits. This is mostly because of cost. However, if you want to save time, the BLP-10.7+ is a BNC drop in replacement. In some cases, you'd still have to make your own inline resistor module or add it to your card. While the BLP-10.7+ is labeled as 10.7mhz, that is the point where it stops being 0db. The -3db cutoff point is > 14mhz (-2.93db @ 14mhz), and the filter curve is very close to the DdD filter curve.  Some companies name their filters by the 0db point (mini-circuits) and some companies name their filters by the -3db point. Check the datasheets to be sure.  -3db and less is considered okay for the pass band. 
+
 At a certain point, things start to be subjective and relative to personal preference. I've seen this echoed in the community, some people prefer a sharp image, which tends to show the noise a little more (which results in a slightly lower ld-analyse SNR), and some people prefer a softer image with less noise (which results in a higher ld-analyse SNR). The placement of the components in the filter setup can change the result, i will document both ways, where i can. **NOTE** the soft/sharp filtering configuration is different per card + amp setup, and some cases, even OPPOSITE of each other. 
 
 For the daring: it is possible to mod CX card with a 54mhz crystal. Heatsink required, and fan blowing in the "general direction" suggested. At 54msps rate, it seems to be able to work with laserdisc RF with **no low pass filter** (this is good because the low pass filter is the most cumbersome item to obtain):
