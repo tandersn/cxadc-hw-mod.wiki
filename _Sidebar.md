@@ -8,7 +8,7 @@
 - [Readouts](https://github.com/tandersn/cxadc-hw-mod/wiki#readouts)
 - [The Various Assemblies](https://github.com/tandersn/cxadc-hw-mod/wiki#assemblies)
 
-## AD8367 RMS Setu
+## AD8367 RMS Setup
 - [Overview](https://github.com/tandersn/cxadc-hw-mod/wiki#assemblies)
 - [AD8367 CX card mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise))
 - [Optional: BNC mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack)
