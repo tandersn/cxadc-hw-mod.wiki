@@ -1,5 +1,9 @@
 # Overview
 
+> NOTE #1: The following is intended for high bandwidth mediums, like laserdisc, if you are just starting out capturing VHS, you probably don't need to mod your card first. Later, if you determine you have low signal output and need to use an amplifier, then come back.
+
+> NOTE #2: The mods here are designed to work as a package, and the ideal result will come from having all the components working together. If you only mod your card, without adding any other components, you may not see much improvement. 
+
 The reason for HW modification is because we are using the devices for something other than the intentions they were designed for. 
 
 The CX card was designed to capture CVBS signals, so probably somewhere around 8mhz max frequency expectations, and the input filtering is designed around that. That's a fine frequency for VHS, but it is way too low for laserdisc, and possibly for some other tape formats (like SVHS).
