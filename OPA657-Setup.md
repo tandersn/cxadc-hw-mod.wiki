@@ -1,7 +1,7 @@
 
 * CARD:    White PCIe CX23883 card (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/stockCXwhite.jpg)
 * AMP:     OPA657 with manual gain adjusted (pic to identify: https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/th-532925870.jpg)
-* FILTER:  Mini Circuits SXLP-13+
+* FILTER:  Mini Circuits SXLP-13+ (or BLP-10.7+)
 * CRYSTAL: 40MHz - ABRACON ABLS2-40.000MHZ-D4YF-T 18pF 30ppm HC-49/US 
 * POWER:   3x AAA battery holder with switch: https://www.amazon.com/LUORNG-Battery-Holder-Switch-Cover/dp/B09MLRNC6N
 * MISC:    resistors, capacitors, small project box, SMA/BNC/RCA adapters and connectors, small zip ties, double sided foam tape
