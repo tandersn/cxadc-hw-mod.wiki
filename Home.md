@@ -64,6 +64,10 @@ My first setup, and a fine tunable configuration. If the AD8367 RMS setup is lik
 
 For me personally, I like the highly detailed control over the ease of use, so i actually use the OPA657 setup still, as my main setup.
 
+### No Solder Setkup
+Some time ago, i was asked to come up with the best "no soldering" setup that i could.  The results were decent. I wouldn't really recommend it though, as the performance is lower and the cost is higher. Including it in the "Historical Documents" for posterity. 
+* [No Solder Setup](https://github.com/tandersn/cxadc-hw-mod/blob/main/The_Historical_Documents/NoSolderSetup.pdf)
+
 ***
 
 
