@@ -66,7 +66,7 @@ I just used some ordinary glue to glue the small box to the batter holder. Note 
 ### Using the two 3xAA holders
 The two 3xAA holders with the switches incorporated are the easiest to set up. You literally just connect the wires and your done. It can be fragile, as when the items are not physically connected together, the wires will break after a time, being moved a lot. It's also harder to move around. If you plan on leaving your amp setup in one place for long periods of time though, this actually works just fine. 
 * Simply wire the 2 battery holders as shown here, and use both switches to turn on and off:
-![wired](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/wired_direct.jpg)
+![wired](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/wired_direct.png)
 
 Possibly there is some way to make a neat little package with the two 3xAA holders as well. Use your imagination!
 
