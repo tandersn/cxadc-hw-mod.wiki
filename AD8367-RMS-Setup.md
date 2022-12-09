@@ -50,5 +50,5 @@ AMP --> Filter --> Resistor --> CX Card
 
 ### NOTE: The "filter / resistor" placement combination with regard to sharp / soft is opposite for AD8367 setup when compared to OPA657 setup. 
 
-## Experimental: AD8367 super sharp setup
+
 
