@@ -27,8 +27,10 @@ https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BN
 * there is no detriment to modifying both inputs, other than you won't be able to use the card for regular CVBS capture.
 * once the you are done, replace the bracket.
 
-### Here's a picture of my crystal and vmux 2 mod:
-![vmux2 mod](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/IMG_20221009_120825_199.jpg)
+### Here's a mock up picture of a crystal and vmux 2 mod:
+![vmux2 mod](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/cxcard4opa657/MODCX_50.jpg)
+
+
 
 
 
