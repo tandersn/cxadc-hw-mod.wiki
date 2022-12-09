@@ -18,7 +18,7 @@ This modification procedure uses 0603 SMD components, for alternates using "big"
 * > Solder a "50" ohm resistor in position R24
 * > Leave C59 unpopulated
 * > Leave C31 unpopulated
-* If using an SVIDEO to BNC breakout dongle: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/svid2bnc.jpeg?raw=true modify vmux 2 (svideo) input to remove components annotated in BLUE: C61, L3, R1
+* If using an SVIDEO to BNC breakout dongle: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/svid2bnc.jpeg modify vmux 2 (svideo) input to remove components annotated in BLUE: C61, L3, R1
 * > Solder a "0" ohm resistor in position L3
 * > Solder a "50" ohm resistor in position R2
 * > Leave C61 unpopulated
