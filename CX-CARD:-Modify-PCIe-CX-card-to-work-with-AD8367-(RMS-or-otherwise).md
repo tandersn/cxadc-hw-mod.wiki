@@ -16,7 +16,7 @@ On the previous pages i mentioned a "soft" and "sharp" setup. There is technical
 
 * It's easier to do the mods if you remove the bracket temporarily, so do that first.
 * Remove the crystal Y1 (in GREEN) and replace with the 40mhz crystal product listed on main page.
-* If using a BNC or SMA to RCA adapter: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/sma2rca.jpg?raw=true or https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/bnc2rca.png , modify vmux 1 (RCA) input to remove components annotated in RED: C59, C31, L8, R24
+* If using a BNC or SMA to RCA adapter: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/sma2rca.jpg or https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/bnc2rca.png , modify vmux 1 (RCA) input to remove components annotated in RED: C59, C31, L8, R24
 
 * > Solder a "0" ohm resistor in position L8
 * > Solder a "330" ohm resistor in position R24
