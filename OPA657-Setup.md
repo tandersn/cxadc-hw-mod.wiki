@@ -21,15 +21,15 @@
 
 As mentioned earlier, using OPA657 with CAV discs requires using the cxlvlcavdd script in the cxadc utils folder:
 ![readout](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4opa657/cxlvlcavdd.png)
-(that's an entire capture of ggv1069 test disc)
+(that's most of a capture of ggv1069 test disc)
 
-Both of the following captures were done with the same exact hardware, just with the components in different orders (soft and sharp). 
+The following captures show the difference in SNR between the two filter setups: soft and sharp.
 
-### CX CARD AD8367 RMS setup with Softer Filter Setup (similar to the DdD) will get you an SNR readout like this:
-![softer filter](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/softer_filter.PNG?raw=true)
+### CX CARD OPA657 setup with Softer Filter Setup (similar to the DdD) will get you an SNR readout like this:
+![softer filter](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/cxcard4opa657/opa657soft.png)
 
 ### CX CARD AD8367 RMS setup with Sharper Filter Setup will get you an SNR readout a little lower, like this:
-![sharper filter](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/sharper_filter.PNG?raw=true)
+![sharper filter](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/cxcard4opa657/opa657sharp.png)
 
 ### Directions for this mod:
 * Mod card input components: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise)
