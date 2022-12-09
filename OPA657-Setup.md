@@ -46,7 +46,7 @@ The following captures show the difference in SNR between the two filter setups:
 Unlike the AD8367 setup, in the OPA657 setup, the difference between soft and sharp filter setup is whether there is a 50ohm resistor present after the filter or not. I chose to make use a removable 50ohm series resistor. 
 
 ### CX CARD OPA657 RMS setup with Sharper Filter Setup:
-AMP --> --> Filter --> CX Card
+AMP --> Filter --> CX Card
 ![res fil](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_opa657_res.jpg)
 
 ### CX CARD OPA657 RMS setup with Softer Filter Setup:
