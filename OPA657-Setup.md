@@ -39,7 +39,7 @@ The following captures show the difference in SNR between the two filter setups:
 * Mod card input components: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-OPA657
 * Mod card for BNC (optional but recommended): https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack
 * > Mod card for direct wire (optional but recommended): https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Direct-Tap-Mod
-* Mod OPA657 board: https://github.com/tandersn/cxadc-hw-mod/wiki/OPA657%20Amp-board-modification
+* Mod OPA657 board: https://github.com/tandersn/cxadc-hw-mod/wiki/OPA657-Amp-board-modification
 * Assemble SXLP13+ LPF: https://github.com/tandersn/cxadc-hw-mod/wiki/Low-Pass-Filter-for-OPA657-set-up  
 
 ## Arranging the components:
