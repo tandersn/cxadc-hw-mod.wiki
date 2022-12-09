@@ -16,3 +16,12 @@
 - [Optional: BNC direct mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Direct-Tap-Mod)
 - [Mod AD8367 RMS board](https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367:-RMS-amp-board-modification)
 - [Assemble Filter](https://github.com/tandersn/cxadc-hw-mod/wiki/Low-Pass-Filter-for-AD8367-set-up)
+
+## OPA657 Setup
+- [Overview](https://github.com/tandersn/cxadc-hw-mod/wiki/OPA657-Setup)
+- [OPA657 Card Mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-OPA657)
+- [Optional: BNC mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack)
+- [Optional: BNC direct mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Direct-Tap-Mod)
+- [OPA657 Amp Board Mod](https://github.com/tandersn/cxadc-hw-mod/wiki/OPA657-Amp-board-modification)
+- [OPA657 Filter Setup](https://github.com/tandersn/cxadc-hw-mod/wiki/Low-Pass-Filter-for-OPA657-set-up)
+
