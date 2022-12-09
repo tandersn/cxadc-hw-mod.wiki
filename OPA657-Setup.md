@@ -37,17 +37,17 @@ The following captures show the difference in SNR between the two filter setups:
 * Mod card input components: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-OPA657
 * Mod card for BNC (optional but recommended): https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack
 * > Mod card for direct wire (optional but recommended): https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Direct-Tap-Mod
-* Mod AD8367 RMS board: https://github.com/tandersn/cxadc-hw-mod/wiki/OPA657:Amp-board-modification
+* Mod OPA657 board: https://github.com/tandersn/cxadc-hw-mod/wiki/OPA657:Amp-board-modification
 * Assemble SXLP13+ LPF: https://github.com/tandersn/cxadc-hw-mod/wiki/Low-Pass-Filter-for-OPA657-set-up  
 
 ## Arranging the components:
 Unlike the AD8367 setup, in the OPA657 setup, the difference between soft and sharp filter setup is whether there is a 50ohm resistor present after the filter or not. I chose to make use a removable 50ohm series resistor. 
 
-### CX CARD OPA657 RMS setup with Softer Filter Setup:
-AMP --> Resistor --> Filter --> CX Card
+### CX CARD OPA657 RMS setup with Sharper Filter Setup:
+AMP --> --> Filter --> CX Card
 ![res fil](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_opa657_res.jpg)
 
-### CX CARD OPA657 RMS setup with Sharper Filter Setup:
+### CX CARD OPA657 RMS setup with Softer Filter Setup:
 AMP --> Filter --> Resistor --> CX Card
 ![fil res](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_opa657_nores.jpg)
 
