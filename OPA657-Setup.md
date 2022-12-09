@@ -28,7 +28,7 @@ The following captures show the difference in SNR between the two filter setups:
 ### CX CARD OPA657 setup with Softer Filter Setup (similar to the DdD) will get you an SNR readout like this:
 ![softer filter](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/cxcard4opa657/opa657soft.png)
 
-### CX CARD AD8367 RMS setup with Sharper Filter Setup will get you an SNR readout a little lower, like this:
+### CX CARD OPA657 setup with Sharper Filter Setup will get you an SNR readout a little lower, like this:
 ![sharper filter](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/cxcard4opa657/opa657sharp.png)
 
 ### Directions for this mod:
