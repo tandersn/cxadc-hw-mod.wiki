@@ -50,7 +50,7 @@ If you don't create a solid fixed setup, the wires to involved in the power supp
 
 ***
  
-###OPTIONAL (but recommended if using 6AA/8AA holders), Incorporate a switch
+### OPTIONAL (but recommended if using 6AA/8AA holders), Incorporate a switch
 In the following pictures, i'll show different switches and connecting with and without the power block. There's not much complexity here. Just solder the black and red wires to the same rows on your switch, and run the center wire straight through. If you don't know how DPDT switches work, may want to read up a little bit and look at some diagrams.
 * Small DPDT switch, soldered directly to board:
 ![switch1](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/IMG_20221108_161252_436.jpg)
