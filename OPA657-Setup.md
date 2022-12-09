@@ -3,26 +3,24 @@
 * AMP:     OPA657 with manual gain adjusted (pic to identify: https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/th-532925870.jpg)
 * FILTER:  Mini Circuits SXLP-13+ (or BLP-10.7+)
 * CRYSTAL: 40MHz - ABRACON ABLS2-40.000MHZ-D4YF-T 18pF 30ppm HC-49/US 
-* POWER:   
-  * 3x AAA battery holder with switch: https://www.amazon.com/LUORNG-Battery-Holder-Switch-Cover/dp/B09MLRNC6N
+* POWER: The OPA657 needs a split power supply. There are few options, and the easy option is a bit more clumsy, and the more robust option is more work. I recommend the more robust option.
+  * Two 3x AAA battery holder with switch: https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/3aa.jpg  (get a 4xAA if you want to use rechargeable batteries, as they are lower voltage)
+  * One 6x AAA battery holder:  https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/6aa.jpg (get an 8xAA if you want to use rechargeable batteries, as they are lower voltage)
 * MISC:    resistors, capacitors, small project box, SMA/BNC/RCA adapters and connectors, small zip ties, double sided foam tape
 
 ## With this setup, and the mods detailed in the pages to the right, i've achieved very good results. PLEASE READ through all the pages before starting, as some of the _optional_ mods negate some of the steps of other mods. For example: Doing the direct wire mod negates the need to remove / replace SMD components on the cx card.
 
 ### The pros of this setup, and the reasons i put it first are:
-* 5v single supply voltage (easy power configuration)
-* RMS mode means easy capture of CAV discs (no need to use cxlvlcavdd script or 16 bit)
-* overall, less expensive and less complex than opa657 setup.
+* Highly tunable
+* Works better in 50ohm standard impedance values
+
 ### The cons are:
-* The RMS version of the AD8367 board seems very fragile and is damaged easily
-* The 200 ohm load requirement of the AD8367 amps mean you have to buy non-standard resistors (~165-170), or use them in 2 in parallel 
-* The AD8367 has a "self centering" function built in, it doesn't seem to work quite right with laserdisc RF, so this is why the output capacitor is required. In the essence of "less is more", i'd rather have less overall components in the chain.
+* Complex setup requiring split power source
+* Requires special procedure and capture script `cxlvlcavdd` for capturing CAV disks https://github.com/happycube/cxadc-linux3/blob/master/utils/README.md
+* More sensitive to battery charge state than AD8367
 
-
-The last two bullets apply to ALL AD8367 boards. 
-
-As mentioned earlier, the RMS board handles CAV discs nicely:
-![RMS readout](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/readouts/2x330RMS_lvl8_audacity.PNG?raw=true)
+As mentioned earlier, using OPA657 with CAV discs requires using the cxlvlcavdd script in the cxadc utils folder:
+![readout](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4opa657/cxlvlcavdd.png)
 (that's an entire capture of ggv1069 test disc)
 
 Both of the following captures were done with the same exact hardware, just with the components in different orders (soft and sharp). 
