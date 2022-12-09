@@ -62,6 +62,8 @@ Probably the most convenient setup, "That'll do pig, that'll do..."  (or if you'
 My first setup, and a fine tunable configuration. If the AD8367 RMS setup is like driving a 2020 Toyota Prius with a CVT, the OPA657 setup is like driving a 1972 Triumph TR6 with a manual gearbox and a manual choke, "You came in that thing? You're braver than I thought."
 * [OPA657-Setup](https://github.com/tandersn/cxadc-hw-mod/wiki/OPA657-Setup).
 
+For me personally, I like the highly detailed control over the ease of use, so i actually use the OPA657 setup still, as my main setup.
+
 ***
 
 
