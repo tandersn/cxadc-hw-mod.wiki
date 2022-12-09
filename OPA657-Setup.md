@@ -25,7 +25,7 @@
 
 As mentioned earlier, using OPA657 with CAV discs requires using the cxlvlcavdd script in the cxadc utils folder:
 ![readout](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4opa657/cxlvlcavdd.png)
-(that's most of a capture of ggv1069 test disc)
+Above is most of a capture of ggv1069 test disc, using the cxlvlcavdd script that turns down the gain as the capture is being done.
 
 The following captures show the difference in SNR between the two filter setups: soft and sharp.
 
