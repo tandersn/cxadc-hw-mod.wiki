@@ -21,6 +21,7 @@
 * Requires special procedure and capture script `cxlvlcavdd` for capturing CAV disks https://github.com/happycube/cxadc-linux3/blob/master/utils/README.md
 * More sensitive to battery charge state than AD8367
 * Not enough empty component places on the board, so we have to create one extra. 
+* The difference for sharp/soft is "with or without" a series 50 ohm resistor. So you either have to decide ahead of time what you want, or make an extra external 50ohm series resistor component. 
 
 As mentioned earlier, using OPA657 with CAV discs requires using the cxlvlcavdd script in the cxadc utils folder:
 ![readout](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4opa657/cxlvlcavdd.png)
