@@ -21,7 +21,10 @@ Here's a pre modification picture of the board, for reference: https://raw.githu
 ***
 
 ### If using the 6xAA (or 8xAA with rechargeable batteries), modify it to work in dual supply mode
-We need to add a center tap wire, so we can have a +4.5v and -4.5v with a center reference. I'll be incorporating a DPDT switch into my build. I wouldn't really consider this optional, but you could technically get away with taking the batteries out between each usage.  A DPST switch would also work, but there seems to be a lot more selection of DPDT swtiches, and you just abandon the other side and use it as a DPST. The following is just an example of how you can do it. It's up to the reader to tailor it to the supplies they have on hand:
+We need to add a center tap wire, so we can have a +4.5v and -4.5v with a center reference. I'll be incorporating a DPDT switch into my build. I wouldn't really consider this optional, but you could technically get away with taking the batteries out between each usage.  A DPST switch would also work, but there seems to be a lot more selection of DPDT swtiches, and you just abandon the other side and use it as a DPST. The following is just an example of how you can do it. It's up to the reader to tailor it to the supplies they have on hand.
+
+**WARNING!!!** Do not use an 8xAA battery holder with regular brand new AA batteries, the voltage will be too high. Well used regular AAs or rechargeable AAs have a lower voltage. 
+
 * Remove the battery cover to expose the 2 screws:
 ![batts1](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/IMG_20221108_145206_558.jpg)
 * Remove the battery ends for the one connected to the switch, and for the center batteries (image is for 6aa, for 8aa, it'd be on the top):
@@ -30,6 +33,9 @@ We need to add a center tap wire, so we can have a +4.5v and -4.5v with a center
 ![batts2](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/IMG_20221108_150545_274.jpg)
 * Reassemble:
 ![batts3](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/opa657/IMG_20221108_154341_712.jpg)
+
+**CHECK YOUR VOLTAGES!!**
+Before proceeding, insert the batteries and make sure you have 4.5v between the yellow wire and the red wire, and the yellow wire and the black wire.  Double check this, it is very important. 
 
 ***
 
@@ -61,6 +67,8 @@ I just used some ordinary glue to glue the small box to the batter holder. Note 
 The two 3xAA holders with the switches incorporated are the easiest to set up. You literally just connect the wires and your done. It can be fragile, as when the items are not physically connected together, the wires will break after a time, being moved a lot. It's also harder to move around. If you plan on leaving your amp setup in one place for long periods of time though, this actually works just fine. 
 * Simply wire the 2 battery holders as shown here, and use both switches to turn on and off:
 ![wired](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/wired_direct.jpg)
+
+Possibly there is some way to make a neat little package with the two 3xAA holders as well. Use your imagination!
 
 
 
