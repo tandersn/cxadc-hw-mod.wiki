@@ -3,7 +3,7 @@
 * AMP:     RMS mode configured AD8367 board (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/ad8367_RMS/stockAD8367_RMS%20.jpg)
 * FILTER:  Mini Circuits SXLP-13+  (or BLP-10.7+)
 * CRYSTAL: 40MHz - ABRACON ABLS2-40.000MHZ-D4YF-T 18pF 30ppm HC-49/US 
-* POWER:   3x AAA battery holder with switch: https://www.amazon.com/LUORNG-Battery-Holder-Switch-Cover/dp/B09MLRNC6N
+* POWER:   3x AAA battery holder with switch: https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/3aa.jpg
 * MISC:    resistors, capacitors, small project box, SMA/BNC/RCA adapters and connectors, small zip ties, double sided foam tape
 
 ## With this setup, and the mods detailed in the pages to the right, i've achieved very good results. PLEASE READ through all the pages before starting, as some of the _optional_ mods negate some of the steps of other mods. For example: Doing the direct wire mod negates the need to remove / replace SMD components on the cx card.
