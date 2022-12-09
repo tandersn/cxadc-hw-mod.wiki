@@ -32,22 +32,22 @@ The following captures show the difference in SNR between the two filter setups:
 ![sharper filter](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/cxcard4opa657/opa657sharp.png)
 
 ### Directions for this mod:
-* Mod card input components: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise)
+* Mod card input components: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-OPA657
 * Mod card for BNC (optional but recommended): https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack
 * > Mod card for direct wire (optional but recommended): https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Direct-Tap-Mod
-* Mod AD8367 RMS board: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367:-RMS-amp-board-modification
-* Assemble SXLP13+ LPF: https://github.com/tandersn/cxadc-hw-mod/wiki/Low-Pass-Filter-for-AD8367-set-up
+* Mod AD8367 RMS board: https://github.com/tandersn/cxadc-hw-mod/wiki/OPA657:Amp-board-modification
+* Assemble SXLP13+ LPF: https://github.com/tandersn/cxadc-hw-mod/wiki/Low-Pass-Filter-for-OPA657-set-up  
 
 ## Arranging the components:
-### CX CARD AD8367 RMS setup with Softer Filter Setup:
-AMP --> Resistor --> Filter --> CX Card
-![res fil](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_ad8367_res_fil.jpg?raw=true)
+Unlike the AD8367 setup, in the OPA657 setup, the difference between soft and sharp filter setup is whether there is a 50ohm resistor present after the filter or not. I chose to make use a removable 50ohm series resistor. 
 
-### CX CARD AD8367 RMS setup with Sharper Filter Setup:
+### CX CARD OPA657 RMS setup with Softer Filter Setup:
+AMP --> Resistor --> Filter --> CX Card
+![res fil](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_opa657_res.jpg)
+
+### CX CARD OPA657 RMS setup with Sharper Filter Setup:
 AMP --> Filter --> Resistor --> CX Card
-![fil res](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_ad8367_fil_res.jpg?raw=true)
+![fil res](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_opa657_nores.jpg)
 
 ### NOTE: The "filter / resistor" placement combination with regard to sharp / soft is opposite for AD8367 setup when compared to OPA657 setup. 
-
-## Experimental: AD8367 super sharp setup
 
