@@ -29,13 +29,14 @@ We need to add a center tap wire, so we can have a +4.5v and -4.5v with a center
 * Solder a wire to the center battery connector, use any color but red or black (yellow in my pics), so you can differentiate. Remove the switch and solder the black wire directly to the battery connector it was switching. For the examples in these pics, i broke the little plastic nub in the middle, and ran the wire through the hole of the cover. In subsequent mods, i've just made a little notch for the wire in the base. After that, zip tie the wires together: 
 ![batts2](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/IMG_20221108_150545_274.jpg)
 * Reassemble:
-https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/opa657/IMG_20221108_154341_712.jpg
+![batts3](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/opa657/IMG_20221108_154341_712.jpg)
 
 ***
 
 ### OPTIONAL (but recommended): Mount amp board to battery case.
+If you don't create a solid fixed setup, the wires to involved in the power supply can break after repeated bending. 
 * Mark out holes in battery case and drill them out, ensuring the posts land in flat areas inside the battery holder, and so the amp will be offset to towards the bottom:
-![batts2](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/IMG_20221108_150545_274.jpg)
+![batts3](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/opa657/IMG_20221108_154341_712.jpg)
 * Use mounting hardware that came with amp, or use old leftover computer motherboard mounting studs.  Just need to make sure to use flat head screws to screw the studs on:
 ![mount1](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/IMG_20221108_154351_659.jpg)
 
