@@ -25,7 +25,7 @@ We need to add a center tap wire, so we can have a +4.5v and -4.5v with a center
 * Remove the battery cover to expose the 2 screws:
 ![batts1](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/IMG_20221108_145206_558.jpg)
 * Remove the battery ends for the one connected to the switch, and for the center batteries (image is for 6aa, for 8aa, it'd be on the top):
-![batts2](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/IMG_20221108_145206_558.jpg)
+![batts2](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/IMG_20221108_145403_796.jpg)
 * Solder a wire to the center battery connector, use any color but red or black (yellow in my pics), so you can differentiate. Remove the switch and solder the black wire directly to the battery connector it was switching. For the examples in these pics, i broke the little plastic nub in the middle, and ran the wire through the hole of the cover. In subsequent mods, i've just made a little notch for the wire in the base. After that, zip tie the wires together: 
 ![batts2](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/IMG_20221108_150545_274.jpg)
 * Reassemble:
