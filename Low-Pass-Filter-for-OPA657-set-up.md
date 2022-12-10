@@ -12,7 +12,7 @@ Pin #1 and Pin #8 are the signal path pins, the rest are all ground (review the 
 
 ***
 
-For OPA657, you either have to decide to solely use "soft" or "sharp" filter setup, or create a series resistor (I'll cover this on another page). If you want to always use "soft", then include the resistor show hereafter in the your filter. If you want sharp, or the option to change on demand, **_DO NOT_** include a resistor in your filter. 
+For OPA657, you either have to decide to solely use "soft" or "sharp" filter setup, or create a series resistor (just follow the same idea as here, but with a 50ohm resistor in place of where the filter is). If you want to always use "soft", then include the resistor show hereafter in the your filter. If you want sharp, or the option to change on demand, **_DO NOT_** include a resistor in your filter. 
 
 > NOTE: If you include the resistor in your filter, make sure not to connect it with the resistor side towards the amp, this configuration is not tested (or test it, and report back to me). 
 
