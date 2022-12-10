@@ -1,4 +1,3 @@
-(UNDER CONSTRUCTION)
 
 
 * CARD:    White PCIe CX23883 card (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/stockCXwhite.jpg)
