@@ -2,7 +2,9 @@ It goes without saying, but i'm going to say it anyway, you should double check 
 
 The amp boards sold on ebay and aliexpress are most assuredly not configured for optimal use at the frequencies we want, so some modifications are required. The following works well with the numerous VCR and laserdisc players i have tested. To prevent any DC issues, we install a capacitor on the input and output signal path. This negates the need to put a capacitor on the tap point of each device. 
 
-Unfortunately, there are not enough places to put all the components we need, so we have to modify the board a little to accommodate. 
+Unfortunately, there are not enough places to put all the components we need, so we have to modify the board a little to accommodate. NOTE: the output capacitor is not needed in _ALL_ situations, you can try it without if the mod seems daunting. If you have too much DC offset, then you'll need to proceed with that mod.
+
+
 Here's a pre modification picture of the board, for reference: https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/th-532925870.jpg
 
 ***
