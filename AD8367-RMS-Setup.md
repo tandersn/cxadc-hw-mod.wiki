@@ -38,5 +38,6 @@ As mentioned earlier, the RMS board handles CAV discs nicely:
 AMP --> Filter --> Resistor --> CX Card
 ![fil res](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_ad8367_fil_res.jpg?raw=true)
 
+In this picture i'm using a very short cable, if you are using longer cables, design your setup so the resistor and filter connect to the card, this will help reduce any possible high frequency interference picked up by the cable. 
 
 
