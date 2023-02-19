@@ -20,19 +20,13 @@
 * Requires special procedure and capture script `cxlvlcavdd` for capturing CAV disks https://github.com/happycube/cxadc-linux3/blob/master/utils/README.md
 * More sensitive to battery charge state than AD8367
 * Not enough empty component places on the board, so we have to create one extra. 
-* The difference for sharp/soft is "with or without" a series 50 ohm resistor. So you either have to decide ahead of time what you want, or make an extra external 50ohm series resistor component. 
 
 As mentioned earlier, using OPA657 with CAV discs requires using the cxlvlcavdd script in the cxadc utils folder:
 ![readout](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4opa657/cxlvlcavdd.png)
 Above is most of a capture of ggv1069 test disc, using the cxlvlcavdd script that turns down the gain as the capture is being done.
 
-The following captures show the difference in SNR between the two filter setups: soft and sharp.
-
-### CX CARD OPA657 setup with Softer Filter Setup (similar to the DdD) will get you an SNR readout like this:
-![softer filter](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/cxcard4opa657/opa657soft.png)
-
-### CX CARD OPA657 setup with Sharper Filter Setup will get you an SNR readout a little lower, like this:
-![sharper filter](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/cxcard4opa657/opa657sharp.png)
+### CX CARD OPA657 setup will get you an SNR readout like this:
+![filter](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/cxcard4opa657/opa657sharp.png)
 
 ### Directions for this mod:
 * Mod card input components: https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-OPA657
@@ -41,16 +35,9 @@ The following captures show the difference in SNR between the two filter setups:
 * Mod OPA657 board: https://github.com/tandersn/cxadc-hw-mod/wiki/OPA657-Amp-board-modification
 * Assemble SXLP13+ LPF: https://github.com/tandersn/cxadc-hw-mod/wiki/Low-Pass-Filter-for-OPA657-set-up  
 
-## Arranging the components:
-Unlike the AD8367 setup, in the OPA657 setup, the difference between soft and sharp filter setup is whether there is a 50ohm resistor present after the filter or not. I chose to make use a removable 50ohm series resistor. 
 
-### CX CARD OPA657 RMS setup with Sharper Filter Setup:
+
+### CX CARD OPA657 setup:
 AMP --> Filter --> CX Card
 ![res fil](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_opa657_res.jpg)
-
-### CX CARD OPA657 RMS setup with Softer Filter Setup:
-AMP --> Filter --> Resistor --> CX Card
-![fil res](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_opa657_nores.jpg)
-
-### NOTE: The "filter / resistor" placement combination with regard to sharp / soft is opposite for AD8367 setup when compared to OPA657 setup. 
 
