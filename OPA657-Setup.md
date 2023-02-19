@@ -39,5 +39,5 @@ Above is most of a capture of ggv1069 test disc, using the cxlvlcavdd script tha
 
 ### CX CARD OPA657 setup:
 AMP --> Filter --> CX Card
-![res fil](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_opa657_res.jpg)
+![img not available](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_opa657_res.jpg)
 
