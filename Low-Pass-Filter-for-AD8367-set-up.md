@@ -1,6 +1,6 @@
 The SXLP-13+ Low Pass filter from mini-circuits works exceedingly well for Laserdisc and VHS RF capture (it is not sufficient for MUSE LD capture). It's a nice little box with a shield housing already on it. PIN 1 is annotated by a small triangle in one corner of the bottom PCB. 
 
-If you wish to skip this, the BLP-10.7+ also works very well. It costs more, and has a lower cut-off, but does work well (it is still < 3db attenuation @ 14mhz, which is very close to the DdD filter spec). 
+If you wish to skip this, the BLP-10.7+ also works very well. It costs more, and has a lower cut-off, but does work well (it is still < 3db attenuation @ 14mhz). 
 
 ***
 
@@ -13,10 +13,9 @@ Pin #1 and Pin #8 are the signal path pins, the rest are all ground (review the 
 ***
 
 ### Experimental:
-On the previous pages i mentioned a "soft" and "sharp" setup. There is technically, even a "super sharp" setup: By not including a resistor in the filter at all (as shown below in the cable filter setup), and using a 220 ohm resistor for termination. This increases the gain the CX ADC sees though, and on some of my discs, it had me all the way at 0 with no room to go down. Because there are possibly discs that register higher than the ones i have, it is possible you could end up with a situation where you couldn't get the gain low enough. 
+On the previous pages i mentioned a high gain setup achieved by not including a resistor in the filter at all (as shown below in the cable filter setup), and instead using a 220 ohm resistor for termination. This increases the gain the CX ADC sees though, and on some of my discs, it had me all the way at 0 with no room to go down. Because there are possibly discs that register higher than the ones i have, it is possible you could end up with a situation where you couldn't get the gain low enough without an attenuator. 
 
 ***
-Continuing with our regular programming...
 
 In this first setup, i use a simple project box and BNC panel mount connectors:
 ![open lpf](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/open_ad8367_13+.jpg?raw=true)
