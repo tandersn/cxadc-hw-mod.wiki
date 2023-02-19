@@ -8,7 +8,7 @@ This modification procedure uses 0603 SMD components, for alternates using "big"
 
 ***
 ### Experimental:
-On the previous pages i mentioned a "soft" and "sharp" setup. There is technically, even a "super sharp" setup: By not including a resistor in the filter at all (as shown below in the cable filter setup, see filter mod page), and using a 220 ohm resistor for termination. This increases the gain the CX ADC sees though, and on some of my discs, it had me all the way at 0 with no room to go down. Because there are possibly discs that register higher than the ones i have, it is possible you could end up with a situation where you couldn't get the gain low enough in "super sharp" mode. Below are instructions to mode the card with 2x 330ohm resistors. If you instead use a single 220ohm, and no resistor in your filter, you will have the super sharp setup. However, you could run into a situation where the signal is too strong.  You've been warned.  
+There is technically a higher gain setup with ad8367, by not including a resistor in the filter at all (as shown below in the cable filter setup, see filter mod page), and using a 220 ohm resistor for termination. This increases the gain the CX ADC sees, and on some of my discs, it had me all the way at 0 with no room to go down. Because there are possibly discs that register higher than the ones i have, it is possible you could end up with a situation where you couldn't get the gain low enough in that confiugarion. Below are instructions to mode the card with 2x 330ohm resistors. If you instead use a single 220ohm, and no resistor in your filter, you will have the high gain setup. However, you could run into a situation where the signal is too strong. In which case you'd have to use an attenuator.  
 ***
 
 
@@ -34,6 +34,6 @@ https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BN
 ### Here's a picture of my crystal and vmux 2 mod:
 ![vmux2 mod](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/IMG_20221009_120825_199.jpg)
 
-The reason we use 2 330ohm resistors is to get to 165 ohms. Common values are 150 and 180, so we use 2 in parallel to get 165. The ad8367 works with an output load from 175 ohms to 225 ohms per the datasheet. We will be incorporating a 51 ohm resistor in series with our signal path, for a total of about 216.  NOTE: I did try 150 ohm termination with 51 ohm in series, but in my setup, it wasn't as good as the 165 and 51. ymmv.
+The reason we use 2 330ohm resistors is to get to 165 ohms. Common values are 150 and 180, so we use 2 in parallel to get 165. The ad8367 works with an output load from 175 ohms to 225 ohms per the datasheet. We will be incorporating a 51 ohm resistor in series with our signal path, for a total of about 216.  NOTE: I did try 150 ohm termination with 51 ohm in series, but in my setup, it wasn't as good as the 165 and 51.
 
 
