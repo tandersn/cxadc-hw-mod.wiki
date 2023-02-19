@@ -17,4 +17,4 @@ One way, is to cut a BNC/SMA cable in half, and solder the cut ends to the filte
 ***
 In an alternate way, i use a simple project box and BNC panel mount connectors (note this is the ad8367 example picture which shows a resistor in the filter, DO NOT include a resistor in the filter for opa657):
 ![open lpf](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/open_ad8367_13+.jpg?raw=true)
-![close lpf](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/close_ad8367_13+.jpg?raw=true)
+
