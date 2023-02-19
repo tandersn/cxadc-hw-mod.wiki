@@ -19,17 +19,14 @@ The reason this is all based around the PCIe CX cards, is because they are all r
 ***
 ## A note about filtering
 
-In the documentation herein, the default filter is the SXLP-13+ from mini-circuits. This is mostly because of cost. However, if you want to save time, the BLP-10.7+ is a BNC drop in replacement. In some cases, you'd still have to make your own inline resistor module or add it to your card. While the BLP-10.7+ is labeled as 10.7mhz, that is the point where it stops being 0db. The -3db cutoff point is > 14mhz (-2.93db @ 14mhz), and the filter curve is very close to the DdD filter curve.  Some companies name their filters by the 0db point (mini-circuits) and some companies name their filters by the -3db point. Check the datasheets to be sure.  -3db and less is considered okay for the pass band. 
+In the documentation herein, the default filter is the SXLP-13+ from mini-circuits. This is mostly because of cost. However, if you want to save time, the BLP-10.7+ is a BNC drop in replacement. In some cases, you'd still have to make your own inline resistor module or add it to your card. While the BLP-10.7+ is labeled as 10.7mhz, that is the point where it stops being 0db. The -3db cutoff point is > 14mhz (-2.93db @ 14mhz).  Some companies name their filters by the 0db point (mini-circuits) and some companies name their filters by the -3db point. Check the datasheets to be sure.  -3db and less is considered acceptable for the pass band. 
 
-At a certain point, things start to be subjective and relative to personal preference. I've seen this echoed in the community, some people prefer a sharp image, which tends to show the noise a little more (which results in a slightly lower ld-analyse SNR), and some people prefer a softer image with less noise (which results in a higher ld-analyse SNR). The placement of the components in the filter setup can change the result, i will document both ways, where i can. **NOTE** the soft/sharp filtering configuration is different per card + amp setup, and some cases, even OPPOSITE of each other. 
-
-For the daring: it is possible to mod CX card with a 54mhz crystal (at the time of this writing, only chip cx23881 will work at 54mhz, cx23882 has not been tested, cx23880 and cx23883 will drop samples). Heatsink required, and fan blowing in the "general direction" suggested. At 54msps rate, it seems to be able to work with laserdisc RF with **no low pass filter** (this is good because the low pass filter is the most cumbersome item to obtain):
+For the daring: it is possible to mod CX card with a 54mhz crystal (at the time of this writing, only chip cx23881 will work at 54mhz, cx23882 has not been tested, cx23880 and cx23883 will drop samples). Heat sink required, and fan blowing in the "general direction" suggested. At 54msps rate, it seems to be able to work with laserdisc RF with **no low pass filter** (this is good because the low pass filter is the most cumbersome item to obtain):
 * with SXLP-13+ `/getsnr FULL_4300D_rfTap_100InOut100itOPA657_13+lpf_GRN54c2_bi50t_dxvx2_FAN_50k150ciCXlvladj_gain+1_ggv1069.r8.tbc.json
 Total Fields: 50437  Averaged White SNR: 39.894  Averaged Black SNR: 40.622`
 * with no LPF `ggv1069DbS1_4300d_RFtap_mod100iotPA657_NOlpf_smOrngBNC_modBNCg54c2@8x54_Bit50_DXVX2_bgfanhs_cxlvlcav_pgwaydown.r8.tbc.json
 50407 ,39.703 ,40.465`
 
-With no filter, essentially only the "sharper" configuration is available though. 
 ***
 ## Replacing the timing crystal
 
@@ -42,9 +39,9 @@ Note that capturing at speeds slower or faster than 40msps, engages the resample
 ***
 ## About the different amp setups
 
-Using anything other than the RMS amp, you'll also have to use the CAV capture script included with the cxadc driver. This is to account for the signal strength change over the course of the disc. The procedure has a few steps.  The RMS board reduces the complexity of CAV capture.
+Using anything other than the RMS amp and capturing CAV laserdisc, you'll also have to use the CAV capture script included with the cxadc driver. This is to account for the signal strength change over the course of the disc. The procedure has a few steps.  The RMS board reduces the complexity of CAV capture.
 
-When it comes to the AD8367 vs OPA675 setups, when modding the CX card you remove the same onboard components . If using external termination, then technically modding the card is the same, however you'd have to make a custom terminator to use with AD8367 (of about ~170ohms). The opa657 works with 50ohm load. The ad8367 needs just above 200 ohm load. In addition to the ~170 ohm termination you use with the AD8367, you also need a ~50ohm resistor in series with the signal path, either before or after the low pass filter. If doing onboard card mod, removing old components, and replacing with new ones to meet the termination requirements, then it's one 50ohm and one 0ohm for the opa657 setup, and two 330ohm and one 0ohm for the AD8367 setup (you can actually use a single ~170ohm resistor, but that's a non standard value, hard to find). 
+When it comes to the AD8367 vs OPA675 setups, when modding the CX card you remove the same onboard components . If using external termination, then technically modding the card is the same, however you'd have to make a custom terminator to use with AD8367 (of about ~170ohms). The opa657 works with 50ohm load. The ad8367 needs just above 200 ohm load. In addition to the ~170 ohm termination you use with the AD8367, you also need a ~50ohm resistor in series with the signal path after the low pass filter. If doing onboard card mod, removing old components, and replacing with new ones to meet the termination requirements, then it's one 50ohm and one 0ohm for the opa657 setup, and two 330ohm and one 0ohm for the AD8367 setup (you can actually use a single ~170ohm resistor, but that's a non standard value, hard to find). 
 
 Note that using the opa657 board requires a more complex power source,  +5v and -5v, whereas the AD8367 works on a single power source with a wide tolerance. 
 
@@ -55,11 +52,11 @@ Using opa657 and non RMS AD8367 would also require the use of the special CAV ca
 ## Assemblies 
 
 ### AD8367 RMS Setup: 
-Probably the most convenient setup, "That'll do pig, that'll do..."  (or if you're younger: "That'll do donkey, that'll do...").
+Probably the most convenient setup, but works best with short short cable legths. 
 * [AD8367-RMS-Setup](https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-Setup)
 
 ### OPA657 Manual Adjust Setup:
-My first setup, and a fine tunable configuration. If the AD8367 RMS setup is like driving a 2020 Toyota Prius with a CVT, the OPA657 setup is like driving a 1972 Triumph TR6 with a manual gearbox and a manual choke, "You came in that thing? You're braver than I thought."
+A highly tunable configuration. 
 * [OPA657-Setup](https://github.com/tandersn/cxadc-hw-mod/wiki/OPA657-Setup).
 
 For me personally, I like the highly detailed control over the ease of use, so i actually use the OPA657 setup still, as my main setup.
@@ -73,7 +70,7 @@ Some time ago, i was asked to come up with the best "no soldering" setup that i 
 
 ## Readouts
 
-I'd note that the vectorscope readout fromm ggv1069 color bars comes closer to the right level with the sharper filter setup, and this is also the setup i personally prefer:
+The vectorscope readout from ggv1069 color bars captured with opa657 setup:
 ![my ia vectorscope](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/myia_vectorscope.PNG?raw=true)
 
 Here are a few comparison shots (same decode and ld-analyse settings):
