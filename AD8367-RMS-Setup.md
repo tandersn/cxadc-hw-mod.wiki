@@ -24,12 +24,7 @@ As mentioned earlier, the RMS board handles CAV discs nicely:
 ![RMS readout](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/readouts/2x330RMS_lvl8_audacity.PNG?raw=true)
 (that's an entire capture of ggv1069 test disc)
 
-Both of the following captures were done with the same exact hardware, just with the components in different orders (soft and sharp). 
-
-### CX CARD AD8367 RMS setup with Softer Filter Setup (similar to the DdD) will get you an SNR readout like this:
-![softer filter](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/softer_filter.PNG?raw=true)
-
-### CX CARD AD8367 RMS setup with Sharper Filter Setup will get you an SNR readout a little lower, like this:
+### CX CARD AD8367 RMS setup will get you an SNR readout like this:
 ![sharper filter](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/sharper_filter.PNG?raw=true)
 
 ### Directions for this mod:
@@ -39,16 +34,9 @@ Both of the following captures were done with the same exact hardware, just with
 * Mod AD8367 RMS board: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367:-RMS-amp-board-modification
 * Assemble SXLP13+ LPF: https://github.com/tandersn/cxadc-hw-mod/wiki/Low-Pass-Filter-for-AD8367-set-up
 
-## Arranging the components:
-### CX CARD AD8367 RMS setup with Softer Filter Setup:
-AMP --> Resistor --> Filter --> CX Card
-![res fil](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_ad8367_res_fil.jpg?raw=true)
-
-### CX CARD AD8367 RMS setup with Sharper Filter Setup:
+### CX CARD AD8367 RMS setup:
 AMP --> Filter --> Resistor --> CX Card
 ![fil res](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/LowPassFilter/setup_ad8367_fil_res.jpg?raw=true)
-
-### NOTE: The "filter / resistor" placement combination with regard to sharp / soft is opposite for AD8367 setup when compared to OPA657 setup. 
 
 
 
