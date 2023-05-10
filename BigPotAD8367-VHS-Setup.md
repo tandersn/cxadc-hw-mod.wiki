@@ -1,5 +1,5 @@
 * CARD:    White PCIe CX23883 card (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/stockCXwhite.jpg)
-* AMP:     Big Pot AD8367 board (pic to identify: https://github.com/tandersn/cxadc-hw-mod/main/X_Pictures/BigPotAD8367/stock_big_pot_AD8367.PNG)
+* AMP:     Big Pot AD8367 board (pic to identify: https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/BigPotAD8367/stock_big_pot_AD8367.PNG)
 * FILTER:  Uses filter components built into CX card
 * POWER:   3x AAA battery holder with switch: https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/3aa.jpg
 * MISC:    resistors, capacitors, small project box, SMA/BNC/RCA adapters and connectors, small zip ties, double sided foam tape
