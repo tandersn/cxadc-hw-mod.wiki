@@ -1,6 +1,6 @@
 # Overview
 
-> NOTE #1: The following is intended for high bandwidth mediums, like laserdisc, if you are just starting out capturing VHS, you probably don't need to mod your card first. Later, if you determine you have low signal output and need to use an amplifier, then come back.
+> NOTE #1: My initial objectives in modifying CX cards and amplifiers were for capturing high bandwidth mediums, like laserdisc, if you are just starting out capturing VHS, you probably don't need to mod your card. Check BigPotAd8367.
 
 > NOTE #2: The mods here are designed to work as a package, and the ideal result will come from having all the components working together. If you only mod your card, without adding any other components, you may not see much improvement. 
 
