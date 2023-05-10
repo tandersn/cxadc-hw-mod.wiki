@@ -33,7 +33,8 @@ It is suspected that the higher impedance input of AD8367 (200 ohm) might reduce
 
 ### Directions for this mod:
 * Mod card for BNC (optional but recommended): https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack
-* Mod AD8367 Big Pot board: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367bigpot-amp-board-modificationn
+* Mod AD8367 Big Pot board: https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367bigpot-amp-board-modification
+
 
 Connection diagram / layout:
 ![VHS connections](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/BigPotAD8367/VHS_connection_diagram.png)
