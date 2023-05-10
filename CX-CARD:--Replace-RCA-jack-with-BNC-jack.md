@@ -4,6 +4,7 @@ I actually prefer to mod my cards with a BNC jack if they don't happen to have o
 
 
 This mod is pretty simple:
+* Remove C31 from the card, this bridges VMUX0 and VMUX1, which can degrade signals.
 * Remove the card bracket
 * Remove the RCA jack, you can either de-solder it, or remove it mechanically. Video of how to remove it mechanically with just wire cutters and good old fashion elbow grease: https://youtube.com/shorts/eFz4xIisDBg
 * Put the bracket back on the card (yup, do this first)
