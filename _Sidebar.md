@@ -9,6 +9,12 @@
 - [Readouts](https://github.com/tandersn/cxadc-hw-mod/wiki#readouts)
 - [The Various Assemblies](https://github.com/tandersn/cxadc-hw-mod/wiki#assemblies)
 
+## AD8367 Big Pot VHS Setup
+- [Overview](https://github.com/tandersn/cxadc-hw-mod/wiki/BigPotAD8367-VHS-Setup)
+- [Optional: BNC mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack)
+- [AD8367 Big Pot board Mod](https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367:-RMS-amp-board-modification)
+
+
 ## AD8367 RMS Setup
 - [Overview](https://github.com/tandersn/cxadc-hw-mod/wiki/AD8367-RMS-Setup)
 - [AD8367 CX card mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:-Modify-PCIe-CX-card-to-work-with-AD8367-(RMS-or-otherwise))
