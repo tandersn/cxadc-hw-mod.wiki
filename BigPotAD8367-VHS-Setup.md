@@ -21,6 +21,11 @@ The last two bullets apply to ALL AD8367 boards.
 As mentioned earlier, this setup performs nicely:
 ![Big Pot Example](https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/BigPotAD8367/big_pot_ad8367_screenshot.PNG)
 
+It is suspected that the higher impedance input of AD8367 (200 ohm) might reduce crosshatch. More testing is needed to confirm, but this capture didn't seem to have any:
+![Big Pot Example Zoom](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/BigPotAD8367/big_pot_ad8367_screenshot_zoom.PNG)
+
+
+
 ### Connecting to the card:
 * Use an S-Video to BNC breakout cable. 
 * Use an RCA to BNC adapter, and remove C31 from the CX card if needed.
