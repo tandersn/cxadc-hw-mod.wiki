@@ -52,6 +52,9 @@ Using opa657 and non RMS AD8367 would also require the use of the special CAV ca
 
 ***
 ## Assemblies 
+### AD8367 Big Pot VHS Setup: 
+Only for use with VHS, but the easiest to get going.
+* [BigPotAd8367](https://github.com/tandersn/cxadc-hw-mod/wiki/BigPotAD8367-VHS-Setup)
 
 ### AD8367 RMS Setup: 
 Probably the most convenient setup, but works best with short short cable legths. 
