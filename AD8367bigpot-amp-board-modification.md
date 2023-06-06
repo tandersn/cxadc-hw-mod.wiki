@@ -2,7 +2,7 @@ It goes without saying, but i'm going to say it anyway, you should double check 
 
 The amp boards sold on ebay and aliexpress are most assuredly not configured for optimal use at the frequencies we want, so some modifications are required. The AD8367 has internal 200 ohm termination, which works well with the VHS decks i have tested. 
 
-###NOTE: You _MUST_ use a very short cable from the VCR/LD player to the amp, like the one pictured in the connection diagram.
+### NOTE: You _MUST_ use a very short cable from the VCR/LD player to the amp, like the one pictured in the connection diagram.
 
 Here's a pre modification picture of the big pot board, for reference: https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/BigPotAD8367/stock_big_pot_AD8367.PNG
 
