@@ -15,4 +15,6 @@ Here's a pre modification picture of the big pot board, for reference: https://r
 
 ![ad8367rmspackage](https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/ad8367_RMS/done.jpg)
 Here is an example using the other RMS board, with the power block removed, and the amp affixed to the battery pack.
+
+
 That's it. 
