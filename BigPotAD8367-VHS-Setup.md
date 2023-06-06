@@ -11,6 +11,7 @@
 * Capacitor built in so no capacitor needed on tap points
 * Wide compatibility and eas of use
 ### The cons are:
+* You _MUST_ use a very short cable from the VCR/LD player to the amp
 * On my big pot AD8367 boards, the gain knob is backwards 
 * The 200 ohm load requirement of the AD8367 amps mean you have accommodate it in some way, here we put a 150 ohm resistor after the amp, which limits the overall gain achievable (but it still seems sufficient) 
 * The AD8367 has a "self centering" function built in, it doesn't seem to work quite right, so this is why the output capacitor is required. In the essence of "less is more", i'd rather have less overall components in the chain.
