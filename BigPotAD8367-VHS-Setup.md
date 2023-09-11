@@ -4,7 +4,7 @@
 * POWER:   3x AAA battery holder with switch: https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/3aa.jpg
 * MISC:    resistors, capacitors, small project box, SMA/BNC/RCA adapters and connectors, small zip ties, double sided foam tape
 
-* Purchase link:  https://discord.com/channels/665557267189334046/782578245408653313/1146467045148471296
+* Purchase link: https://www.aliexpress.us/item/2251832840614311.html
 
 ## With this setup, and the mods detailed in the pages to the right, i've achieved very good results. PLEASE READ through all the pages before starting, as some of the _optional_ mods negate some of the steps of other mods. 
 
