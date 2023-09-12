@@ -1,4 +1,4 @@
-## NOTE: The process outlined in this page was intended to be informational with regard to capturing "Laserdisc" RF. If you are intending to only capture VHS RF, please see the "bigpotAD8367" guide instead.
+## NOTE: The process outlined in this page was intended to be informational with regard to capturing "Laserdisc" RF. If you are intending to only capture VHS RF, you don't need to do this. 
 
 * CARD:    White PCIe CX23883 card (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/stockCXwhite.jpg)
 * AMP:     RMS mode configured AD8367 board (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/ad8367_RMS/stockAD8367_RMS%20.jpg)
