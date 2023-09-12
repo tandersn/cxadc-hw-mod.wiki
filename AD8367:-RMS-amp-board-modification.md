@@ -1,3 +1,5 @@
+## NOTE: The process outlined in this page was intended to be informational with regard to capturing "Laserdisc" RF. If you are intending to only capture VHS RF, you don't need to do this. 
+
 It goes without saying, but i'm going to say it anyway, you should double check each connection after each mod, with your multimeter. It can save you trouble later...  (yes, i'm going to say this on almost every mod page!)
 
 The amp boards sold on ebay and aliexpress are most assuredly not configured for optimal use at the frequencies we want, so some modifications are required. The AD8367 has internal 200 ohm termination, which works well with the laserdisc players i have tested. To prevent and DC issues, we install a capacitor on the input and output signal path. 
