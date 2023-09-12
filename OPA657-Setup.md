@@ -1,4 +1,4 @@
-
+## NOTE: The process outlined in this page was intended to be informational with regard to capturing "Laserdisc" RF. If you are intending to only capture VHS RF, please see the "bigpotAD8367" guide instead.
 
 * CARD:    White PCIe CX23883 card (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/stockCXwhite.jpg)
 * AMP:     OPA657 with manual gain adjusted (pic to identify: https://raw.githubusercontent.com/tandersn/cxadc-hw-mod/main/X_Pictures/opa657/th-532925870.jpg)
