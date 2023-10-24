@@ -10,5 +10,5 @@ The following crystals / XTALs have been tested and known to work in at least so
 
 50.0000MHZ 18PF SMD 0.53000 3.18 PART: XC2672CT-ND *DID WORK* (known to work on cx23881, not tested on others) 
 
-54.0000MHZ 8PF SMD 0.56000 3.36 PART: XC2555CT-ND *DID WORK*  (known to work on cx23881 only, worked on one of my cx23883s, and not on another, cx23882 not tested)
+54.0000MHZ 8PF SMD 0.56000 3.36 PART: XC2555CT-ND *DID WORK*  (known to work on cx23881, worked on one of my cx23883s, and not on another, cx23882 not tested)
 
