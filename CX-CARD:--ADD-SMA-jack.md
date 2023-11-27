@@ -1,6 +1,6 @@
 WARNING:  Doing this mod makes it more difficult to change the card bracket from full height to half height, but since i know of no half height brackets for this card, that might be a moot point. I thought i would disclaim it anyways...
 
-You can do an SMA mod easier than BNC *if you have a punch*. BNC is more sturdy, but if you are careful, SMA is fine. Doing the SMA mod instead of BNC, you will use vmux0 instead of vmux1. This is just to illustrate the possibility, the info must be combined with the other mods to get it right. 
+You can do an SMA mod easier than BNC *if you have a punch*. BNC is more sturdy, but if you are careful, SMA is fine. Doing the SMA mod illustrated here instead of BNC, you will use vmux0 instead of vmux1 (adjust accordingly if you combine mods and connect to different vmux). This is just to illustrate the possibility, the info must be combined with the other mods to get it right. It is also possible to take parts of this mod and the direct wire bnc mod, to just remove c31 and use sma mod with vmux1 input. 
 
 You need to move c31 to the c16 spot, or you can combine with some of the direct wire mods to connect to the vmux1 cap (need to break traces for RCA jack).
 
