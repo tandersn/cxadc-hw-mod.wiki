@@ -31,5 +31,8 @@
 - [OPA657 Amp Board Mod](https://github.com/tandersn/cxadc-hw-mod/wiki/OPA657-Amp-board-modification)
 - [OPA657 Filter Setup](https://github.com/tandersn/cxadc-hw-mod/wiki/Low-Pass-Filter-for-OPA657-set-up)
 
+## SMA MOD
+- [Optional: SMA mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--ADD-SMA-jack)
+
 ## LD No Solder Setup (depricated)
 - [No Solder Setup](https://github.com/tandersn/cxadc-hw-mod/blob/main/The_Historical_Documents/NoSolderSetup.pdf)
