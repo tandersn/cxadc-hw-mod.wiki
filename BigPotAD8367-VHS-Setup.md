@@ -1,6 +1,6 @@
-##NOTE: WARNING:  It has recently come to light that crosshatch is most likely caused by too great a load (too low of an impedance) being connected to the tap point and causing the head amp to clip. The AD8367 board is internally terminated at 200 ohms, it cannot be changed, which is too low in most cases. 
+## NOTE: WARNING:  It has recently come to light that crosshatch is most likely caused by too great a load (too low of an impedance) being connected to the tap point and causing the head amp to clip. The AD8367 board is internally terminated at 200 ohms, it cannot be changed, which is too low in most cases. 
 
-#This page exists for historical purposes only.
+# This page exists for historical purposes only.
 
 
 * CARD:    White PCIe CX23883 card (pic to identify: https://github.com/tandersn/cxadc-hw-mod/blob/main/X_Pictures/cxcard4ad8367/stockCXwhite.jpg)
