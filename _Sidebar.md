@@ -8,7 +8,7 @@
 - [Different Amplifiers](https://github.com/tandersn/cxadc-hw-mod/wiki#about-the-different-amp-setups)
 - [Readouts](https://github.com/tandersn/cxadc-hw-mod/wiki#readouts)
 - [The Various Assemblies](https://github.com/tandersn/cxadc-hw-mod/wiki#assemblies)
-
+- [Test Crystals](https://github.com/tandersn/cxadc-hw-mod/wiki/Crystals-(XTAL))
 ## AD8367 Big Pot VHS Setup
 - [Overview](https://github.com/tandersn/cxadc-hw-mod/wiki/BigPotAD8367-VHS-Setup)
 - [Optional: BNC mod](https://github.com/tandersn/cxadc-hw-mod/wiki/CX-CARD:--Replace-RCA-jack-with-BNC-jack)
